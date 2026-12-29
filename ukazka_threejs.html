@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>MINE-HUB – ukázka Three.js</title>
+<!-- Ukázka sestavení 3D návrhu z GLB katalogu. Spustit přes server ve složce katalogu:
+     python3 -m http.server   →   http://localhost:8000/ukazka_threejs.html   (Three.js z CDN unpkg.com)
+     Umístění objektu z mapy editoru: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180, scale = scale. -->
+<style>body{margin:0;font-family:system-ui,sans-serif;overflow:hidden;background:#d9d5cc}
+#info{position:fixed;left:8px;top:8px;background:#fffc;padding:8px 10px;border-radius:8px;font-size:13px;max-width:360px}
+select{font-size:14px;margin-top:4px;max-width:100%}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head><body><div id="info"><b>MINE-HUB – GLB ve Three.js</b><br><span id="stav">načítám…</span><br>
+<select id="skupina"><option value="">všechny skupiny</option></select><br><span id="vyber">Ťukni na model.</span></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const r=new THREE.WebGLRenderer({antialias:true});r.setPixelRatio(devicePixelRatio);r.setSize(innerWidth,innerHeight);
+r.outputColorSpace=THREE.SRGBColorSpace;document.body.append(r.domElement);
+const sc=new THREE.Scene();sc.background=new THREE.Color(0xd9d5cc);
+const cam=new THREE.PerspectiveCamera(50,innerWidth/innerHeight,0.05,2000);cam.position.set(0,55,75);
+const ctl=new OrbitControls(cam,r.domElement);
+sc.add(new THREE.HemisphereLight(0xffffff,0x8a7a66,1.6));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(10,20,8);sc.add(sun);
+sc.add(new THREE.GridHelper(200,200,0x9a8f7e,0xbdb4a6));
+const data=(await (await fetch('mine_hub.json')).json()).modely.filter(m=>m.glb);
+const sk=[...new Set(data.flatMap(m=>m.mine_hub.skupiny))].sort();
+sk.forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;document.getElementById('skupina').append(o)});
+const loader=new GLTFLoader(),objs=[];
+let n=0;const stav=document.getElementById('stav');
+// rozložení do řad podle skutečné velikosti (rozmery_m), mezera 1 m
+let x=0,z=0,radaHloubka=0;const SIRKA=60;
+for(const m of data){
+  const w=m.glb_rozmery_m.x,d=m.glb_rozmery_m.z;
+  if(x+w>SIRKA){x=0;z+=radaHloubka+1;radaHloubka=0}
+  const px=x+w/2-(m.glb_aabb_m.min[0]+m.glb_aabb_m.max[0])/2, pz=z+d/2-(m.glb_aabb_m.min[2]+m.glb_aabb_m.max[2])/2;
+  x+=w+1;radaHloubka=Math.max(radaHloubka,d);
+  loader.load(m.glb,g=>{g.scene.position.set(px-SIRKA/2,0,pz);g.scene.userData.m=m;g.scene.traverse(o=>o.userData.root=g.scene);sc.add(g.scene);objs.push(g.scene);
+    stav.textContent='GLB načteno '+(++n)+' / '+data.length;},undefined,e=>console.warn(m.id,e));
+}
+document.getElementById('skupina').onchange=e=>objs.forEach(o=>o.visible=!e.target.value||o.userData.m.mine_hub.skupiny.includes(e.target.value));
+const ray=new THREE.Raycaster(),p=new THREE.Vector2();
+r.domElement.addEventListener('click',e=>{p.set(e.clientX/innerWidth*2-1,-e.clientY/innerHeight*2+1);ray.setFromCamera(p,cam);
+  const h=ray.intersectObjects(objs.filter(o=>o.visible),true)[0];if(!h)return;const m=h.object.userData.root.userData.m;
+  document.getElementById('vyber').innerHTML='<b>'+m.nazev+'</b><br><code>'+m.id+'</code><br>'+m.rozmery_m.x+' × '+m.rozmery_m.y+' × '+m.rozmery_m.z+' m · '+m.glb_zdroj;});
+addEventListener('resize',()=>{cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight)});
+r.setAnimationLoop(()=>{ctl.update();r.render(sc,cam)});
+</script></body></html>
