@@ -1,46 +1,46 @@
 # MODEL-CATALOG-02 – rozšířený katalog modelů
 
-Vygenerováno 2026-12-29 nástrojem `tools/katalog_v2/katalog_v2.sh` z knihovny editoru (`assets/pirati/katalog.json`).
+Vygenerováno 2026-12-31 nástrojem `tools/katalog_v2/katalog_v2.sh` z knihovny editoru (`assets/pirati/katalog.json`).
 Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 ## Souhrn
 
 | | počet |
 |---|---|
-| modelů celkem | 917 |
-| se 4 náhledy | 911 |
-| animovaných / s pohyblivými částmi | 72 |
-| stavebnicových dílů | 310 |
-| v kolekci MINE-HUB | 515 |
-| s GLB (Three.js) | 515 |
-| použitých aspoň v jedné mapě | 656 |
-| map prohledaných | 24 |
+| modelů celkem | 977 |
+| se 4 náhledy | 971 |
+| animovaných / s pohyblivými částmi | 82 |
+| stavebnicových dílů | 347 |
+| v kolekci MINE-HUB | 573 |
+| s GLB (Three.js) | 573 |
+| použitých aspoň v jedné mapě | 655 |
+| map prohledaných | 22 |
 
 ### MINE-HUB podle skupin
 
-- Starobylá civilizace V1/V2: 180
+- Starobylá civilizace V1/V2: 185
 - Jeskynní skály, převisy a suť: 147
-- Kamenná architektura a dlažba: 121
+- Kamenná architektura a dlažba: 138
+- Důlní vozíky a koleje: 57
 - Osvětlení a dekorace: 56
-- Vodní kola, kanály a stavidla: 35
-- Dřevěné konstrukce a zábradlí: 31
-- Mechanické převody: 30
-- Použito v mapách dolu: 25
-- Důlní vozíky a koleje: 22
+- Vodní kola, kanály a stavidla: 38
+- Dřevěné konstrukce a zábradlí: 36
+- Mechanické převody: 32
+- Použito v mapách dolu: 29
+- Energetické rozvody a krystaly: 23
 - Kovárny, výhně a nářadí: 19
-- Energetické rozvody a krystaly: 13
 
 ### Stavebnice podle druhu
 
 - skály: 90
-- stěny: 68
-- dlažba: 59
-- dřevěné konstrukce: 38
-- pilíře: 29
-- schody: 8
+- stěny: 72
+- dlažba: 65
+- dřevěné konstrukce: 39
+- pilíře: 33
+- schody: 18
+- energetické kanály: 15
 - koleje: 8
-- energetické kanály: 5
-- zábradlí: 5
+- zábradlí: 7
 
 ## Soubory
 
@@ -76,10 +76,10 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 ## GLB pro Three.js (zatím jen kolekce MINE-HUB)
 
-- `models/<id>.glb`: 515 modelů, 77.0 MB; cesta je v `models.json` v poli `glb` (relativně k `models.json`).
-- 371 převzato ze zdrojového GLB (rozměry i poloha sedí s herním meshem na 1 cm a měřítko 1); geometrie a materiály z Blenderu, textury převedené na WebP.
-- 144 exportováno z herního meshe: geometrie, rozměry, pivot a měřítko přesně jako ve hře, textury uvnitř GLB.
-- 20 modelů má aspoň jeden přibližný materiál (pole `glb_materialy_priblizne`): ve hře používají procedurální shader (pískovec s rýhami, skály dolu, záře), který formát glTF neumí; GLB má místo něj PBR materiál v hlavní barvě shaderu, s barvami vrcholů a září. Vzhled je proto jednodušší než ve hře.
+- `models/<id>.glb`: 573 modelů, 107.8 MB; cesta je v `models.json` v poli `glb` (relativně k `models.json`).
+- 423 převzato ze zdrojového GLB (rozměry i poloha sedí s herním meshem na 1 cm a měřítko 1); geometrie a materiály z Blenderu, textury převedené na WebP.
+- 150 exportováno z herního meshe: geometrie, rozměry, pivot a měřítko přesně jako ve hře, textury uvnitř GLB.
+- 22 modelů má aspoň jeden přibližný materiál (pole `glb_materialy_priblizne`): ve hře používají procedurální shader (pískovec s rýhami, skály dolu, záře), který formát glTF neumí; GLB má místo něj PBR materiál v hlavní barvě shaderu, s barvami vrcholů a září. Vzhled je proto jednodušší než ve hře.
 - Textury jsou v GLB jako WebP (rozšíření `EXT_texture_webp`, Three.js `GLTFLoader` ho načte sám; starší prohlížeče bez WebP nezobrazí textury). Každý GLB je samostatný, sdílené textury jsou proto v několika souborech.
 - Pomocné značky editoru (prvky Rokliny `rk_*`, `mc_*`, skokový bod, sestavy `sestava_*`) nejsou samostatné modely, v MINE-HUB ani mezi GLB nejsou.
 - Souřadnice: +Y nahoru, metry, pivot = počátek GLB (stejný jako ve hře). Umístění podle mapy editoru: `position = (pos[0], y, pos[1])`, `rotation.y = -rot_deg·π/180`, `scale`. Přední strana modelu je nedostupná.
@@ -90,4 +90,4 @@ Modely bez čtyř náhledů (6): enemy_guard, npc_barnabas, npc_silas, npc_roder
 
 Modely bez dat meshe (23, jen údaje z katalogu): enemy_guard, npc_barnabas, npc_silas, npc_roderick, npc_tobias, training_dummy, animal_turtle, animal_lizard, animal_gull, enemy_zbrojmistr, enemy_crab, enemy_rock_crab, enemy_hermit_crab, enemy_rock_guardian, enemy_desert_scorpion, enemy_scorpion_king, enemy_tide_guardian, enemy_rohac, enemy_monkey, enemy_monkey_thrower, enemy_monkey_king, enemy_mole, enemy_mole_armored
 
-Aktuální modely nepoužité v žádné mapě editoru: 248
+Aktuální modely nepoužité v žádné mapě editoru: 309
