@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Texty hádanek</title><style>
+body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#f6f1e7;color:#2b2620;line-height:1.5}
+main{max-width:1000px;margin:0 auto;padding:14px}
+h1{font-size:1.6em;margin:.2em 0}h2{font-size:1.25em;margin:1.6em 0 .4em;border-bottom:2px solid #d8c9a8;padding-bottom:3px}
+h3{font-size:1.05em;margin:1em 0 .3em}
+nav{position:sticky;top:0;background:#2e4a52;padding:8px 14px;z-index:5;overflow-x:auto;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;margin-right:14px;font-size:.92em}
+a{color:#1b5fa8}.m{color:#6b6257;font-size:.9em}
+.dlazdice{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.d{background:#fff;border-radius:10px;box-shadow:0 1px 3px #0002;overflow:hidden;text-decoration:none;color:inherit;display:block}
+.d img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e9e2d3;display:block}
+.d .t{padding:7px 9px}.d b{display:block}.d small{color:#6b6257}
+.box{background:#fff;border-radius:10px;padding:10px 14px;box-shadow:0 1px 3px #0002;margin:8px 0}
+ol.kroky>li{margin:.5em 0}table{border-collapse:collapse;width:100%;background:#fff;font-size:.92em}
+th,td{border:1px solid #e2d8c4;padding:4px 7px;text-align:left;vertical-align:top}th{background:#efe6d3}
+code{background:#0000000d;padding:0 4px;border-radius:4px;font-size:.92em}
+.pravidla li{margin:.3em 0}.tab{overflow-x:auto}
+.odkazy a{display:inline-block;background:#fff;border-radius:8px;padding:6px 10px;margin:3px;box-shadow:0 1px 2px #0002;text-decoration:none}
+</style></head><body><main><p class='m'><a href='../'>← Level design</a> · zdroj <code>docs/TEXTY_HADANEK.md</code> (1. 1. 2027)</p><h1 id="texty-hádanek--neprozrazovat-řešení">Texty hádanek – neprozrazovat řešení</h1>
+<p>Platí pro úkoly (<code>objectives[].text</code>, <code>brief</code>), myšlenky Eliase (<code>think</code>), poznámky (<code>remarks</code>), cedule a texty objektů (<code>params.text</code>, <code>message</code>).</p>
+<p>Zavedeno 18. 12. 2026 po přístavu: úkol „Zatěž závaží dvěma bednami a uvolni brzdu navijáku“ a hláška „Na plošinu u sloupu musí dvě bedny“ vyzradily celou hádanku.</p>
+<h2 id="pravidla">Pravidla</h2>
+<ul><li><b>Úkol = cíl, ne postup.</b> „Otevři vrata dílny“, ne „Zatěž závaží dvěma bednami a uvolni brzdu“.</li><li><b>Elias popisuje, neradí.</b> Co vidí, slyší, co se právě stalo: „Brzda povolila, ale buben se ani nehnul. Vrata jsou na to moc těžká.“ Ne „musím dát bedny na plošinu“.</li><li><b>Žádná čísla a pořadí řešení</b> (dvě bedny, první pod lano, tři znaky v pořadí …), pokud je hráč nemá objevit sám ve světě (deska, reliéf, nápis).</li><li><b>Neúspěch = co se stalo, ne co je správně.</b> „Plošina se naklonila. Lano ji drží jen za jeden konec.“ – ne „První bedna musí stát přímo pod lanem.“</li><li><b>Po vyřešení části</b> jen následek („Plošina klesla a lano se napnulo.“), ne další krok.</li><li><b>Ovládání se vysvětlovat smí</b> (jak se tlačí, otáčí, skáče) – to není řešení.</li><li><b>Svět radí místo textu:</b> světlo, tyrkysová záře cíle, směr vody, poloha objektů. Chybí-li stopa ve světě, přidej ji do mapy, ne do textu.</li></ul>
+<h2 id="kontrola-před-commitem">Kontrola před commitem</h2>
+<ul><li>Projdi všechny nové texty hádanky: dají se pochopit, aniž by prozradily, CO udělat se KTERÝM objektem?</li><li>Slova jako „musím / musíš / dej / polož / zatěž / nejdřív / pak“ spolu s názvem dílu hádanky jsou varování.</li></ul></main></body></html>

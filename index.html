@@ -26,7 +26,7 @@ th{width:32%;color:#6a4a2a;font-weight:600}h3{margin:14px 0 4px;font-size:15px}.
 code{font-size:12px;word-break:break-all}
 @media(max-width:600px){.pohl{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
-<header><h1>Katalog modelů (<span id="celkem"></span>)<a id="odkaz"></a><a href="textury.html">Textury →</a></h1>
+<header><h1>Katalog modelů (<span id="celkem"></span>)<a id="odkaz"></a><a href="textury.html">Textury →</a><a href="level_design/">Level design →</a></h1>
 <input type="search" id="hledat" placeholder="Hledat název, id, kit, materiál…">
 <div class="filtry">
 <select id="karta"><option value="">Všechny karty</option></select>
@@ -60,8 +60,8 @@ function kresli(){
  const q=$('hledat').value.toLowerCase(),f={k:$('karta').value,kit:$('kit').value,r:$('rodina').value,s:$('skupina').value,st:$('stav').value};
  const v=M.filter(m=>(!f.k||m.karta==f.k)&&(!f.kit||m.kit==f.kit)&&(!f.st||m.stav==f.st)&&(!f.r||(m.stavebnice&&m.stavebnice.rodina==f.r))
   &&(!f.s||(m.mine_hub&&m.mine_hub.skupiny.includes(f.s)))&&(!$('jenmh').checked||m.mine_hub)&&(!$('jenan').checked||anim(m))
-  &&(!$('jenpouz').checked||Object.keys(m.mapy).length)&&(!$('jenglb').checked||m.glb)&&(!q||hled(m).includes(q)));
- $('pocet').textContent='Zobrazeno '+v.length;
+  &&(!$('jenpouz').checked||Object.keys(m.mapy).length)&&(!MAPA||m.mapy[MAPA])&&(!$('jenglb').checked||m.glb)&&(!q||hled(m).includes(q)));
+ $('pocet').textContent='Zobrazeno '+v.length+(MAPA?' – jen modely z mapy '+MAPA:'');
  $('mrizka').innerHTML=v.map(m=>'<div class="k" onclick="detail(\''+m.id+'\')">'+(m.nahledy.persp?'<img loading="lazy" src="'+m.nahledy.persp+'" alt="">':'<div class="bez">bez náhledu</div>')+
   '<div class="n">'+esc(m.nazev)+'</div><div class="id">'+esc(m.id)+'</div><div>'+m.rozmery_m.x+' × '+m.rozmery_m.y+' × '+m.rozmery_m.z+' m</div>'+
   '<div>'+(m.trojuhelniky!=null?Math.round(m.trojuhelniky)+' △':'')+'</div><span class="st '+m.stav+'">'+(STAV[m.stav]||m.stav)+'</span>'+
@@ -107,5 +107,8 @@ function detail(id){
 }
 function zavri(){$('det').style.display='none'}
 $('det').addEventListener('click',e=>{if(e.target.id=='det')zavri()});
+// odkaz s filtrem (stránka level designu): #q=…&karta=…&kit=…&stav=…&mapa=<id mapy>
+const H=new URLSearchParams(location.hash.slice(1)), MAPA=H.get('mapa')||'';
+[['q','hledat'],['karta','karta'],['kit','kit'],['stav','stav']].forEach(([k,i])=>{if(H.has(k))$(i).value=H.get(k)});
 ['hledat','karta','kit','rodina','skupina','stav','jenmh','jenan','jenpouz','jenglb'].forEach(i=>$(i).addEventListener('input',kresli));kresli();
 </script></body></html>

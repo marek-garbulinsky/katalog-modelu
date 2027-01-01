@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Profil podzemí</title><style>
+body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#f6f1e7;color:#2b2620;line-height:1.5}
+main{max-width:1000px;margin:0 auto;padding:14px}
+h1{font-size:1.6em;margin:.2em 0}h2{font-size:1.25em;margin:1.6em 0 .4em;border-bottom:2px solid #d8c9a8;padding-bottom:3px}
+h3{font-size:1.05em;margin:1em 0 .3em}
+nav{position:sticky;top:0;background:#2e4a52;padding:8px 14px;z-index:5;overflow-x:auto;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;margin-right:14px;font-size:.92em}
+a{color:#1b5fa8}.m{color:#6b6257;font-size:.9em}
+.dlazdice{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.d{background:#fff;border-radius:10px;box-shadow:0 1px 3px #0002;overflow:hidden;text-decoration:none;color:inherit;display:block}
+.d img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e9e2d3;display:block}
+.d .t{padding:7px 9px}.d b{display:block}.d small{color:#6b6257}
+.box{background:#fff;border-radius:10px;padding:10px 14px;box-shadow:0 1px 3px #0002;margin:8px 0}
+ol.kroky>li{margin:.5em 0}table{border-collapse:collapse;width:100%;background:#fff;font-size:.92em}
+th,td{border:1px solid #e2d8c4;padding:4px 7px;text-align:left;vertical-align:top}th{background:#efe6d3}
+code{background:#0000000d;padding:0 4px;border-radius:4px;font-size:.92em}
+.pravidla li{margin:.3em 0}.tab{overflow-x:auto}
+.odkazy a{display:inline-block;background:#fff;border-radius:8px;padding:6px 10px;margin:3px;box-shadow:0 1px 2px #0002;text-decoration:none}
+</style></head><body><main><p class='m'><a href='../'>← Level design</a> · zdroj <code>docs/PROFIL_PODZEMI.md</code> (1. 1. 2027)</p><h1 id="profil-podzemí">Profil podzemí</h1>
+<p>Společné optimalizované nastavení všech podzemních map (21. 12. 2026). Každá podzemní mapa z něj vychází</p>
+<p>a ve svém souboru má jen odchylky. Vznikl z měření Svatyně Kamene přílivu na telefonu (Samsung S20 FE,</p>
+<p>CAVE-LIGHTING-02 R4: souboj 54,9 → 21,8 ms GPU).</p>
+<h2 id="pravidla">Pravidla</h2>
+<div class='tab'><table><tr><th>Pravidlo</th><th>Výchozí</th><th>Proč</th></tr><tr><td><code>slunce</code></td><td><code>false</code></td><td>Směrové světlo jeskyně telefon počítá pro každý pixel, i když je slabé (~2 ms). Skryje se a jeho síla (<code>slunce_do_okoli</code> 0,6) přejde do okolního světla, takže jas zůstane.</td></tr><tr><td><code>max_svetel</code></td><td>4</td><td>Skutečným světlem svítí jen nejbližší lucerny a ohně; ostatní jen hoří a září (pool <code>builder_torches.gd</code>).</td></tr><tr><td><code>stiny</code></td><td>1</td><td>Stín bodového světla = 6 pohledů navíc. Stín vrhá jen nejbližší lucerna.</td></tr><tr><td><code>svit_postav</code></td><td><code>true</code></td><td>Elias je v tmě čitelný vlastním svitem materiálu (<code>SvetloPostav</code>), ne světlem (dvě světla postav stála 25 ms).</td></tr></table></div>
+<p>Mimo profil, ale platí pro všechna podzemí už v kódu: zapečený terén (<code>teren_zapekac.gd</code>), odraz vody a zapečené</p>
+<p>světelné skvrny počítané ve vrcholech, kaustiky z textury.</p>
+<h2 id="jak-se-nastaví">Jak se nastaví</h2>
+<ul><li><b>Editor:</b> Okolí → Okolní svět… → Efekty jeskyně → <b>Profil podzemí</b> (zaškrtnout). Vedle odchylky: počet světel, stínů a slunce. Do mapy se uloží <code>environment.atmosphere.podzemi = {&quot;profil&quot;: &quot;zakladni&quot;, …odchylky}</code>.</li><li><b>Nálada mapy</b> (barvy) zůstává v náladách prostoru dlaždic (<code>params.atmo</code>) a v Efektech jeskyně (mlha, prach, odraz vody, svit postav – barva a tón). Efekty se zapínají po jednom a mají výchozí hodnoty.</li><li><b>Kontrola</b> upozorní na podzemí bez profilu, na víc světel nebo stínů, než je rozpočet (4 / 1), a na zapnuté slunce.</li><li><b>Test výkonu</b> (menu hry Test → Grafika a výkon) má v každém podzemí řádky „jeskyně: bez slunce“, „bez luceren a ohňů“ a „lucerny bez stínů“, takže výsledky map jdou porovnat.</li></ul>
+<h2 id="kde-je-v-kódu">Kde je v kódu</h2>
+<ul><li>hra: <code>scripts/vfx/profil_podzemi.gd</code> (pravidla a profily), použití <code>builder_chapter.gd → _profil_podzemi</code>, slunce do okolního světla <code>day_cycle.gd → _apply_cave</code>, pool luceren <code>builder_torches.gd → max_svetel</code></li><li>editor: <code>src/core/environs.gd → PODZEMI_PROFIL, PODZEMI_LIMIT, podzemi()</code> (stejné hodnoty jako hra – při změně upravit obě místa), Kontrola <code>src/core/validate.gd → podzemi_issues</code>, export podzemí vrstev <code>game_export.gd</code></li><li>test hry <code>tools/tests/profil_podzemi_test.gd</code>, snímky před a po <code>tools/tests/podzemi_snimky.gd &lt;složka&gt; &lt;mapa&gt;</code></li></ul>
+<h2 id="mapy-s-profilem">Mapy s profilem</h2>
+<p>Podzemí svatyně (<code>tajemstvi_ztracene_svatyne_podzemi1</code>), pevnost (<code>zapomenuta_korzarska_pevnost_podzemi1</code>),</p>
+<p>Svatyně Kamene přílivu (<code>svatyne_kamene_prilivu</code>, vlastní svit i pro bosse a stín jen u kuželu průrvy).</p>
+<p>Nové podzemí: zapnout profil, nastavit nálady prostoru a efekty, spustit Kontrolu a Test výkonu.</p></main></body></html>
