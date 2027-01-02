@@ -1,6 +1,6 @@
 {
  "vygenerovano": "2027-01-02",
- "modelu": 987,
+ "modelu": 990,
  "modely": [
   {
    "id": "enemy_guard",
@@ -136,7 +136,14 @@
    "interaktivni": false,
    "nahledy": {},
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -212,6 +219,13 @@
    "mapy": {
     "f02_les_test": 2,
     "mine_hala": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "ztraceny_pristav_zatoka": 1
    },
    "lod": null,
@@ -286,7 +300,14 @@
    "interaktivni": false,
    "nahledy": {},
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -361,7 +382,14 @@
    "nahledy": {},
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -435,7 +463,14 @@
    "interaktivni": false,
    "nahledy": {},
    "mapy": {
-    "f02_les_test": 2
+    "f02_les_test": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -1078,7 +1113,14 @@
     "side": "previews/jeskynni_tma_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -1211,7 +1253,14 @@
     "side": "previews/kokos_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 10
+    "f02_les_test": 10,
+    "test_trava_r31_0": 10,
+    "test_trava_r31_a": 10,
+    "test_trava_r31_b": 10,
+    "test_trava_r31_c": 10,
+    "test_trava_r32_a": 10,
+    "test_trava_r32_b": 10,
+    "test_trava_r32_c": 10
    },
    "lod": null,
    "stavebnice": null,
@@ -1316,7 +1365,14 @@
     "side": "previews/kokos_zeleny_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 5
+    "f02_les_test": 5,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5
    },
    "lod": null,
    "stavebnice": null,
@@ -1633,7 +1689,14 @@
     "side": "previews/upgradeable_building_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 5
+    "f02_les_test": 5,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5
    },
    "lod": null,
    "stavebnice": null,
@@ -1791,7 +1854,14 @@
     "side": "previews/animal_turtle_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 4
+    "f02_les_test": 4,
+    "test_trava_r31_0": 4,
+    "test_trava_r31_a": 4,
+    "test_trava_r31_b": 4,
+    "test_trava_r31_c": 4,
+    "test_trava_r32_a": 4,
+    "test_trava_r32_b": 4,
+    "test_trava_r32_c": 4
    },
    "lod": null,
    "stavebnice": null,
@@ -1976,7 +2046,14 @@
     "side": "previews/animal_lizard_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 6
+    "f02_les_test": 6,
+    "test_trava_r31_0": 6,
+    "test_trava_r31_a": 6,
+    "test_trava_r31_b": 6,
+    "test_trava_r31_c": 6,
+    "test_trava_r32_a": 6,
+    "test_trava_r32_b": 6,
+    "test_trava_r32_c": 6
    },
    "lod": null,
    "stavebnice": null,
@@ -2171,6 +2248,13 @@
    },
    "mapy": {
     "f02_les_test": 5,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5,
     "ztraceny_pristav_zatoka": 2,
     "ostruvky_dilky": 1
    },
@@ -4913,6 +4997,13 @@
     "ostrov_les": 1,
     "ostrov_vraky": 1,
     "tajemstvi_ztracene_svatyne": 4,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 6,
     "zapomenuta_korzarska_pevnost": 3,
     "ztraceny_pristav_zatoka": 2,
@@ -5096,7 +5187,14 @@
    },
    "mapy": {
     "f02_les_test": 4,
-    "tajemstvi_ztracene_svatyne": 2
+    "tajemstvi_ztracene_svatyne": 2,
+    "test_trava_r31_0": 4,
+    "test_trava_r31_a": 4,
+    "test_trava_r31_b": 4,
+    "test_trava_r31_c": 4,
+    "test_trava_r32_a": 4,
+    "test_trava_r32_b": 4,
+    "test_trava_r32_c": 4
    },
    "lod": null,
    "stavebnice": null,
@@ -5762,6 +5860,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 1
    },
    "lod": null,
@@ -6149,7 +6254,14 @@
     "side": "previews/corsair_puzzle_pillar_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -6590,7 +6702,14 @@
    },
    "mapy": {
     "f02_les_test": 3,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3
    },
    "lod": null,
    "stavebnice": null,
@@ -7265,7 +7384,14 @@
     "side": "previews/obelisk_medium_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -7479,7 +7605,14 @@
     "side": "previews/obelisk_trio_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -7665,7 +7798,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -7851,7 +7991,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -8037,7 +8184,14 @@
     "side": "previews/ruin_arch_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -8523,7 +8677,14 @@
     "side": "previews/stone_circle_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -8661,6 +8822,13 @@
     "f02_les_test": 8,
     "svatyne_kamene_prilivu": 2,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 8,
+    "test_trava_r31_a": 8,
+    "test_trava_r31_b": 8,
+    "test_trava_r31_c": 8,
+    "test_trava_r32_a": 8,
+    "test_trava_r32_b": 8,
+    "test_trava_r32_c": 8,
     "water_puzzle_02_r1": 2,
     "zapomenuta_korzarska_pevnost": 30
    },
@@ -8878,6 +9046,13 @@
    "mapy": {
     "f02_les_test": 2,
     "ostrov_les": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "ostruvky_dilky": 2
    },
    "lod": null,
@@ -9060,6 +9235,13 @@
     "spirala_hlubin": 6,
     "svatyne_kamene_prilivu": 20,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 6,
+    "test_trava_r31_a": 6,
+    "test_trava_r31_b": 6,
+    "test_trava_r31_c": 6,
+    "test_trava_r32_a": 6,
+    "test_trava_r32_b": 6,
+    "test_trava_r32_c": 6,
     "water_puzzle_02_r1": 18,
     "ostruvek_krabi_1": 3,
     "ostruvek_krabi_2": 1,
@@ -9252,6 +9434,13 @@
     "spirala_hlubin": 5,
     "svatyne_kamene_prilivu": 8,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 8,
+    "test_trava_r31_a": 8,
+    "test_trava_r31_b": 8,
+    "test_trava_r31_c": 8,
+    "test_trava_r32_a": 8,
+    "test_trava_r32_b": 8,
+    "test_trava_r32_c": 8,
     "water_puzzle_02_r1": 22,
     "ztraceny_pristav_zatoka": 2,
     "ostruvek_krabi_1": 3,
@@ -9479,6 +9668,13 @@
     "spirala_hlubin": 6,
     "svatyne_kamene_prilivu": 5,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 4,
+    "test_trava_r31_a": 4,
+    "test_trava_r31_b": 4,
+    "test_trava_r31_c": 4,
+    "test_trava_r32_a": 4,
+    "test_trava_r32_b": 4,
+    "test_trava_r32_c": 4,
     "water_puzzle_02_r1": 10,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 2,
@@ -9667,6 +9863,13 @@
     "spirala_hlubin": 5,
     "svatyne_kamene_prilivu": 6,
     "tajemstvi_ztracene_svatyne": 10,
+    "test_trava_r31_0": 16,
+    "test_trava_r31_a": 16,
+    "test_trava_r31_b": 16,
+    "test_trava_r31_c": 16,
+    "test_trava_r32_a": 16,
+    "test_trava_r32_b": 16,
+    "test_trava_r32_c": 16,
     "water_puzzle_02_r1": 20,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 3,
@@ -9868,6 +10071,13 @@
    "mapy": {
     "f02_les_test": 5,
     "ostrov_les": 13,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5,
     "water_puzzle_02_r1": 11
    },
    "lod": null,
@@ -10442,6 +10652,13 @@
    },
    "mapy": {
     "f02_les_test": 12,
+    "test_trava_r31_0": 12,
+    "test_trava_r31_a": 12,
+    "test_trava_r31_b": 12,
+    "test_trava_r31_c": 12,
+    "test_trava_r32_a": 12,
+    "test_trava_r32_b": 12,
+    "test_trava_r32_c": 12,
     "water_puzzle_02_r1": 4
    },
    "lod": null,
@@ -10562,6 +10779,13 @@
    },
    "mapy": {
     "f02_les_test": 12,
+    "test_trava_r31_0": 12,
+    "test_trava_r31_a": 12,
+    "test_trava_r31_b": 12,
+    "test_trava_r31_c": 12,
+    "test_trava_r32_a": 12,
+    "test_trava_r32_b": 12,
+    "test_trava_r32_c": 12,
     "water_puzzle_02_r1": 11
    },
    "lod": null,
@@ -10682,6 +10906,13 @@
    },
    "mapy": {
     "f02_les_test": 29,
+    "test_trava_r31_0": 29,
+    "test_trava_r31_a": 29,
+    "test_trava_r31_b": 29,
+    "test_trava_r31_c": 29,
+    "test_trava_r32_a": 29,
+    "test_trava_r32_b": 29,
+    "test_trava_r32_c": 29,
     "water_puzzle_02_r1": 5
    },
    "lod": null,
@@ -10803,7 +11034,14 @@
    "mapy": {
     "f02_les_test": 27,
     "opici_ostrov": 5,
-    "svatyne_kamene_prilivu": 6
+    "svatyne_kamene_prilivu": 6,
+    "test_trava_r31_0": 27,
+    "test_trava_r31_a": 27,
+    "test_trava_r31_b": 27,
+    "test_trava_r31_c": 27,
+    "test_trava_r32_a": 27,
+    "test_trava_r32_b": 27,
+    "test_trava_r32_c": 27
    },
    "lod": null,
    "stavebnice": null,
@@ -10923,7 +11161,14 @@
    },
    "mapy": {
     "f02_les_test": 16,
-    "svatyne_kamene_prilivu": 2
+    "svatyne_kamene_prilivu": 2,
+    "test_trava_r31_0": 16,
+    "test_trava_r31_a": 16,
+    "test_trava_r31_b": 16,
+    "test_trava_r31_c": 16,
+    "test_trava_r32_a": 16,
+    "test_trava_r32_b": 16,
+    "test_trava_r32_c": 16
    },
    "lod": null,
    "stavebnice": null,
@@ -11038,6 +11283,13 @@
     "f02_les_test": 6,
     "svatyne_kamene_prilivu": 9,
     "tajemstvi_ztracene_svatyne": 14,
+    "test_trava_r31_0": 6,
+    "test_trava_r31_a": 6,
+    "test_trava_r31_b": 6,
+    "test_trava_r31_c": 6,
+    "test_trava_r32_a": 6,
+    "test_trava_r32_b": 6,
+    "test_trava_r32_c": 6,
     "water_puzzle_02_r1": 14,
     "zapomenuta_korzarska_pevnost": 21
    },
@@ -11261,7 +11513,14 @@
     "side": "previews/workshop_shelter_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 2
+    "f02_les_test": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -11473,7 +11732,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "mine_hala": 1
+    "mine_hala": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -11684,6 +11950,13 @@
    },
    "mapy": {
     "f02_les_test": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "zapomenuta_korzarska_pevnost": 1
    },
    "lod": null,
@@ -11989,6 +12262,13 @@
     "f02_les_test": 3,
     "mine_hala": 1,
     "mine_r21_stanice": 1,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3,
     "zapomenuta_korzarska_pevnost": 2,
     "ztraceny_pristav_zatoka": 1
    },
@@ -12277,7 +12557,14 @@
     "side": "previews/workshop_weapon_rack_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 2
+    "f02_les_test": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -12542,6 +12829,13 @@
     "f02_les_test": 8,
     "mine_r21_stanice": 4,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 8,
+    "test_trava_r31_a": 8,
+    "test_trava_r31_b": 8,
+    "test_trava_r31_c": 8,
+    "test_trava_r32_a": 8,
+    "test_trava_r32_b": 8,
+    "test_trava_r32_c": 8,
     "zapomenuta_korzarska_pevnost": 1,
     "ztraceny_pristav_zatoka": 4,
     "ostruvek_krabi_2": 1,
@@ -14345,7 +14639,14 @@
     "side": "previews/silas_house_body_lod0_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": {
     "urovne": [
@@ -14567,7 +14868,14 @@
     "side": "previews/silas_forge_roof_lod0_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": {
     "urovne": [
@@ -17885,7 +18193,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "tajemstvi_ztracene_svatyne": 1
+    "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -18859,6 +19174,13 @@
     "f02_les_test": 1,
     "opici_ostrov": 1,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 5,
     "ztraceny_pristav_zatoka": 3
    },
@@ -21014,6 +21336,13 @@
     "f02_les_test": 1,
     "mine_hala": 1,
     "mine_r21_stanice": 2,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1,
     "zapomenuta_korzarska_pevnost": 18,
     "ztraceny_pristav_zatoka": 5
@@ -21406,6 +21735,13 @@
     "mine_m03_draha": 2,
     "mine_m03_zpet": 1,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "zapomenuta_korzarska_pevnost": 1,
     "ztraceny_pristav_zatoka": 3
    },
@@ -21564,6 +21900,13 @@
     "mine_m03_zpet": 1,
     "mine_r21_stanice": 3,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 5,
     "ztraceny_pristav_zatoka": 1
    },
@@ -21719,6 +22062,13 @@
     "mine_hala": 1,
     "mine_r21_stanice": 2,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1,
     "zapomenuta_korzarska_pevnost": 9,
     "ztraceny_pristav_zatoka": 3
@@ -21910,7 +22260,14 @@
    "mapy": {
     "f02_les_test": 3,
     "svatyne_kamene_prilivu": 5,
-    "tajemstvi_ztracene_svatyne": 3
+    "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3
    },
    "lod": null,
    "stavebnice": null,
@@ -22555,7 +22912,14 @@
    "mapy": {
     "f02_les_test": 1,
     "svatyne_kamene_prilivu": 20,
-    "tajemstvi_ztracene_svatyne": 9
+    "tajemstvi_ztracene_svatyne": 9,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -23620,6 +23984,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ostruvky_dilky": 2
    },
    "lod": null,
@@ -37314,6 +37685,13 @@
    },
    "mapy": {
     "f02_les_test": 3,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3,
     "zapomenuta_korzarska_pevnost": 6
    },
    "lod": null,
@@ -43260,6 +43638,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 1
    },
    "lod": null,
@@ -48300,6 +48685,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 3
    },
    "lod": null,
@@ -52341,6 +52733,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 2
    },
    "lod": null,
@@ -52515,6 +52914,13 @@
     "f02_les_test": 1,
     "mine_hala": 1,
     "mine_r21_stanice": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 7,
     "ztraceny_pristav_zatoka": 1
    },
@@ -55380,6 +55786,13 @@
    "mapy": {
     "f02_les_test": 5,
     "mine_hala": 2,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5,
     "zapomenuta_korzarska_pevnost": 5
    },
    "lod": null,
@@ -57857,6 +58270,13 @@
    "mapy": {
     "f02_les_test": 1,
     "tajemstvi_ztracene_svatyne": 2,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 3,
     "ostruvky_dilky": 1
    },
@@ -75260,6 +75680,13 @@
     "f02_les_test": 1,
     "mine_hala": 1,
     "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 5
    },
    "lod": null,
@@ -75492,6 +75919,13 @@
    "mapy": {
     "f02_les_test": 1,
     "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 4,
     "ostruvek_vrak_1": 1,
     "ostruvky_dilky": 4
@@ -76459,6 +76893,13 @@
    "mapy": {
     "f02_les_test": 1,
     "mine_r21_stanice": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1
    },
    "lod": null,
@@ -80313,7 +80754,14 @@
     "side": "previews/barnabas_house_v1_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -81173,7 +81621,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": {
@@ -81375,7 +81830,14 @@
     "side": "previews/barnabas_house_v1_m06_chimney_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -83208,6 +83670,13 @@
     "opici_ostrov": 3,
     "ostrov_les": 3,
     "ostrov_vraky": 3,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3,
     "ztraceny_pristav_zatoka": 3,
     "ostruvek_krabi_1": 3,
     "ostruvek_krabi_2": 3,
@@ -83460,6 +83929,13 @@
     "opici_ostrov": 1,
     "ostrov_les": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 1,
     "ostruvek_krabi_2": 1,
@@ -83679,6 +84155,13 @@
     "opici_ostrov": 1,
     "ostrov_les": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 1,
@@ -84447,6 +84930,13 @@
    "mapy": {
     "f02_les_test": 8,
     "ostrov_les": 10,
+    "test_trava_r31_0": 8,
+    "test_trava_r31_a": 8,
+    "test_trava_r31_b": 8,
+    "test_trava_r31_c": 8,
+    "test_trava_r32_a": 8,
+    "test_trava_r32_b": 8,
+    "test_trava_r32_c": 8,
     "water_puzzle_02_r1": 2,
     "ztraceny_pristav_zatoka": 8
    },
@@ -85323,6 +85813,13 @@
     "opici_ostrov": 1,
     "ostrov_les": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1,
     "ztraceny_pristav_zatoka": 2,
     "ostruvek_krabi_1": 2,
@@ -86106,6 +86603,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_2": 1,
     "ostruvek_vrak_2": 1,
@@ -86317,7 +86821,14 @@
     "side": "previews/barnabas_v1_d04_basket_fish_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -87311,7 +87822,14 @@
     "side": "previews/barnabas_v1_e01_woodpile_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 2
+    "f02_les_test": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": {
@@ -87521,7 +88039,14 @@
     "side": "previews/barnabas_v1_e02_woodpile_small_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -87732,7 +88257,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -88095,7 +88627,14 @@
     "side": "previews/barnabas_v1_e05_chopping_block_axe_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -88268,7 +88807,14 @@
     "side": "previews/barnabas_v1_e06_table_small_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -88472,7 +89018,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "mine_hala": 1
+    "mine_hala": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -88852,7 +89405,14 @@
     "side": "previews/barnabas_v1_e09_firepit_ready_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -89371,7 +89931,14 @@
     "side": "previews/mlyn_telo_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -89535,7 +90102,14 @@
     "side": "previews/mlyn_kolo_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -89699,7 +90273,14 @@
     "side": "previews/mlyn_lopatka_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -89904,7 +90485,14 @@
     "side": "previews/mlyn_kormidlo_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -90057,7 +90645,14 @@
     "side": "previews/mlyn_dvere_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -90210,7 +90805,14 @@
     "side": "previews/mlyn_okenice_L_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -90363,7 +90965,14 @@
     "side": "previews/mlyn_okenice_P_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -90478,6 +91087,13 @@
     "f02_les_test": 2,
     "opici_ostrov": 24,
     "ostrov_les": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 14,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 1,
@@ -90600,6 +91216,13 @@
     "opici_ostrov": 31,
     "ostrov_les": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 8,
+    "test_trava_r31_a": 8,
+    "test_trava_r31_b": 8,
+    "test_trava_r31_c": 8,
+    "test_trava_r32_a": 8,
+    "test_trava_r32_b": 8,
+    "test_trava_r32_c": 8,
     "water_puzzle_02_r1": 44,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_krabi_1": 1,
@@ -90722,6 +91345,13 @@
     "opici_ostrov": 6,
     "ostrov_les": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 11,
+    "test_trava_r31_a": 11,
+    "test_trava_r31_b": 11,
+    "test_trava_r31_c": 11,
+    "test_trava_r32_a": 11,
+    "test_trava_r32_b": 11,
+    "test_trava_r32_c": 11,
     "water_puzzle_02_r1": 30,
     "ztraceny_pristav_zatoka": 3,
     "ostruvek_krabi_1": 1,
@@ -91234,6 +91864,13 @@
     "ostrov_les": 5,
     "ostrov_vraky": 2,
     "tajemstvi_ztracene_svatyne": 5,
+    "test_trava_r31_0": 12,
+    "test_trava_r31_a": 12,
+    "test_trava_r31_b": 12,
+    "test_trava_r31_c": 12,
+    "test_trava_r32_a": 12,
+    "test_trava_r32_b": 12,
+    "test_trava_r32_c": 12,
     "water_puzzle_02_r1": 14,
     "zapomenuta_korzarska_pevnost": 11,
     "ztraceny_pristav_zatoka": 4,
@@ -91537,6 +92174,13 @@
    "mapy": {
     "f02_les_test": 3,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3,
     "water_puzzle_02_r1": 1,
     "zapomenuta_korzarska_pevnost": 7,
     "ztraceny_pristav_zatoka": 2,
@@ -91868,6 +92512,13 @@
    "mapy": {
     "f02_les_test": 2,
     "tajemstvi_ztracene_svatyne": 2,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "zapomenuta_korzarska_pevnost": 3,
     "ostruvek_krabi_1": 1,
     "ostruvek_krabi_2": 1,
@@ -93003,6 +93654,13 @@
    "mapy": {
     "f02_les_test": 1,
     "ostrov_vraky": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1,
     "ztraceny_pristav_zatoka": 1,
     "ostruvek_vrak_1": 1,
@@ -93926,6 +94584,13 @@
    "mapy": {
     "f02_les_test": 1,
     "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1
    },
    "lod": null,
@@ -94150,6 +94815,13 @@
    "mapy": {
     "f02_les_test": 1,
     "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1
    },
    "lod": null,
@@ -100571,6 +101243,13 @@
     "ostrov_les": 1,
     "svatyne_kamene_prilivu": 3,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "zapomenuta_korzarska_pevnost": 1
    },
    "lod": null,
@@ -101204,7 +101883,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "tajemstvi_ztracene_svatyne": 2
+    "tajemstvi_ztracene_svatyne": 2,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -101888,7 +102574,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "tajemstvi_ztracene_svatyne": 4
+    "tajemstvi_ztracene_svatyne": 4,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -102118,7 +102811,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "tajemstvi_ztracene_svatyne": 5
+    "tajemstvi_ztracene_svatyne": 5,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -102668,6 +103368,13 @@
    "mapy": {
     "f02_les_test": 1,
     "svatyne_kamene_prilivu": 2,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 6
    },
    "lod": null,
@@ -103326,7 +104033,14 @@
     "side": "previews/ancient_shrine_v1_a04_floor_buried_civ2_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -103657,6 +104371,13 @@
    "mapy": {
     "f02_les_test": 2,
     "tajemstvi_ztracene_svatyne": 21,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 4
    },
    "lod": null,
@@ -103887,7 +104608,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "tajemstvi_ztracene_svatyne": 16
+    "tajemstvi_ztracene_svatyne": 16,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -104222,6 +104950,13 @@
    "mapy": {
     "f02_les_test": 1,
     "tajemstvi_ztracene_svatyne": 16,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 1
    },
    "lod": null,
@@ -104557,6 +105292,13 @@
    "mapy": {
     "f02_les_test": 2,
     "tajemstvi_ztracene_svatyne": 23,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 9
    },
    "lod": null,
@@ -105790,7 +106532,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "tajemstvi_ztracene_svatyne": 26
+    "tajemstvi_ztracene_svatyne": 26,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": null,
@@ -106024,6 +106773,13 @@
     "spirala_hlubin": 2,
     "svatyne_kamene_prilivu": 3,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 6
    },
    "lod": null,
@@ -106324,6 +107080,13 @@
    "mapy": {
     "f02_les_test": 2,
     "tajemstvi_ztracene_svatyne": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 6
    },
    "lod": null,
@@ -106625,6 +107388,13 @@
     "f02_les_test": 2,
     "svatyne_kamene_prilivu": 1,
     "tajemstvi_ztracene_svatyne": 8,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 1
    },
    "lod": null,
@@ -106926,6 +107696,13 @@
     "f02_les_test": 1,
     "spirala_hlubin": 2,
     "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 4
    },
    "lod": null,
@@ -107228,6 +108005,13 @@
     "spirala_hlubin": 2,
     "svatyne_kamene_prilivu": 2,
     "tajemstvi_ztracene_svatyne": 15,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2,
     "water_puzzle_02_r1": 3
    },
    "lod": null,
@@ -107457,7 +108241,14 @@
     "side": "previews/ancient_shrine_v1_b10_block_single_civ2_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -107688,7 +108479,14 @@
    "mapy": {
     "f02_les_test": 1,
     "mine_hala": 16,
-    "tajemstvi_ztracene_svatyne": 10
+    "tajemstvi_ztracene_svatyne": 10,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -108586,7 +109384,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "tajemstvi_ztracene_svatyne": 3
+    "tajemstvi_ztracene_svatyne": 3,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -128746,6 +129551,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "ztraceny_pristav_zatoka": 1
    },
    "lod": null,
@@ -151486,7 +152298,14 @@
     "side": "previews/dvur_v1_lodka_kozy_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -151628,7 +152447,14 @@
     "side": "previews/dvur_v1_ukazatel_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -151773,7 +152599,14 @@
     "side": "previews/dvur_v1_susak_ryby_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -151915,7 +152748,14 @@
     "side": "previews/dvur_v1_zvonkohra_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -152060,7 +152900,14 @@
     "side": "previews/dvur_v1_zahradka_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -152202,7 +153049,14 @@
     "side": "previews/dvur_v1_strasak_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -152344,7 +153198,14 @@
     "side": "previews/dvur_v1_dalekohled_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -152490,7 +153351,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "mine_r21_stanice": 1
+    "mine_r21_stanice": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": {
@@ -152680,7 +153548,14 @@
     "side": "previews/kovarna_v1_vyveska_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -152853,7 +153728,14 @@
     "side": "previews/kovarna_v1_brus_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -153067,7 +153949,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "mine_hala": 1
+    "mine_hala": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -153242,7 +154131,14 @@
     "side": "previews/tabor_v1_terc_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -153387,7 +154283,14 @@
     "side": "previews/tabor_v1_houpaci_klada_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -153529,7 +154432,14 @@
     "side": "previews/tabor_v1_praporec_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -153634,7 +154544,14 @@
     "side": "previews/tabor_v1_kruh_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -204227,7 +205144,14 @@
     "side": "previews/nora_v5_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 4
+    "f02_les_test": 4,
+    "test_trava_r31_0": 4,
+    "test_trava_r31_a": 4,
+    "test_trava_r31_b": 4,
+    "test_trava_r31_c": 4,
+    "test_trava_r32_a": 4,
+    "test_trava_r32_b": 4,
+    "test_trava_r32_c": 4
    },
    "lod": null,
    "stavebnice": null,
@@ -204367,6 +205291,13 @@
    },
    "mapy": {
     "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1,
     "water_puzzle_02_r1": 3,
     "ztraceny_pristav_zatoka": 1
    },
@@ -204640,6 +205571,13 @@
     "f02_les_test": 5,
     "opici_ostrov": 7,
     "ostrov_les": 11,
+    "test_trava_r31_0": 5,
+    "test_trava_r31_a": 5,
+    "test_trava_r31_b": 5,
+    "test_trava_r31_c": 5,
+    "test_trava_r32_a": 5,
+    "test_trava_r32_b": 5,
+    "test_trava_r32_c": 5,
     "water_puzzle_02_r1": 33,
     "ostruvek_vrak_2": 1,
     "ostruvky_dilky": 1
@@ -204787,6 +205725,13 @@
     "f02_les_test": 6,
     "opici_ostrov": 21,
     "ostrov_les": 6,
+    "test_trava_r31_0": 6,
+    "test_trava_r31_a": 6,
+    "test_trava_r31_b": 6,
+    "test_trava_r31_c": 6,
+    "test_trava_r32_a": 6,
+    "test_trava_r32_b": 6,
+    "test_trava_r32_c": 6,
     "water_puzzle_02_r1": 19,
     "ostruvek_krabi_2": 1,
     "ostruvek_vrak_1": 1,
@@ -204933,8 +205878,513 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 9
+    "ostrov_les": 9,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "tree_k2_a",
+   "nazev": "Strom K2 – lesní A",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "TREE-KIT-02: rozložitý lesní strom ~7,2 m, široká členitá koruna; kůra R4, listí z atlasu R9B, 2 materiály, LOD 3925 / 1831 / 959 trojúhelníků.",
+   "zdroj": null,
+   "mesh": "res://assets/pirati/modely/tree_k2_a.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/tree_k2_a.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 6.652,
+    "y": 7.814,
+    "z": 7.062
+   },
+   "pudorys_m": null,
+   "usazeni": null,
+   "kolize": {
+    "shape": "cylinder",
+    "radius": 0.55,
+    "height": 3.0,
+    "offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": false,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 3925,
+   "vrcholy": 6074,
+   "meshe": 1,
+   "materialove_sloty": 2,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_kura.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_kura.gdshader",
+     "sdileny_s_modely": 2
+    },
+    {
+     "slot": 1,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_listi.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_listi.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "tree_k2_kura_albedo.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_albedo.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_normal.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_normal.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "formát 21",
+     "soubor": "png",
+     "parametr": "normal_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_moss.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_moss.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "moss_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_listi_atlas.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_listi_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 1,
+     "sdilena_s_modely": 2
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -3.13,
+     -0.6,
+     -3.595
+    ],
+    "max": [
+     3.522,
+     7.214,
+     3.467
+    ]
+   },
+   "pivot": {
+    "popis": "nad patou (model sahá 0.60 m pod pivot), uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.196,
+     3.307,
+     -0.064
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 6.7,
+    "y": 7.2,
+    "z": 7.1
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/tree_k2_a_persp.jpg",
+    "front": "previews/tree_k2_a_front.jpg",
+    "top": "previews/tree_k2_a_top.jpg",
+    "side": "previews/tree_k2_a_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "tree_k2_b",
+   "nazev": "Strom K2 – starý mohutný B",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "TREE-KIT-02: starý mohutný strom ~9,4 m, silný kmen, koruna do strany; kůra R4, listí z atlasu R9B, 2 materiály, LOD 5559 / 2601 / 1586 trojúhelníků.",
+   "zdroj": null,
+   "mesh": "res://assets/pirati/modely/tree_k2_b.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/tree_k2_b.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 9.821,
+    "y": 10.016,
+    "z": 9.681
+   },
+   "pudorys_m": null,
+   "usazeni": null,
+   "kolize": {
+    "shape": "cylinder",
+    "radius": 0.85,
+    "height": 3.0,
+    "offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": false,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 5559,
+   "vrcholy": 8565,
+   "meshe": 1,
+   "materialove_sloty": 2,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_kura.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_kura.gdshader",
+     "sdileny_s_modely": 2
+    },
+    {
+     "slot": 1,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_listi.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_listi.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "tree_k2_kura_albedo.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_albedo.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_normal.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_normal.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "formát 21",
+     "soubor": "png",
+     "parametr": "normal_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_moss.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_moss.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "moss_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_listi_atlas.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_listi_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 1,
+     "sdilena_s_modely": 2
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -3.117,
+     -0.6,
+     -5.715
+    ],
+    "max": [
+     6.704,
+     9.416,
+     3.966
+    ]
+   },
+   "pivot": {
+    "popis": "nad patou (model sahá 0.60 m pod pivot), mimo střed půdorysu (X vlevo, Z vpředu)",
+    "posun_stredu_m": [
+     1.793,
+     4.408,
+     -0.874
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 9.8,
+    "y": 9.4,
+    "z": 9.7
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/tree_k2_b_persp.jpg",
+    "front": "previews/tree_k2_b_front.jpg",
+    "top": "previews/tree_k2_b_top.jpg",
+    "side": "previews/tree_k2_b_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "tree_k2_c",
+   "nazev": "Strom K2 – vysoký lesní C",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "TREE-KIT-02: vysoký štíhlý lesní strom ~13,3 m, koruna vysoko; kůra R4, listí z atlasu R9B, 2 materiály, LOD 4644 / 2181 / 1328 trojúhelníků.",
+   "zdroj": null,
+   "mesh": "res://assets/pirati/modely/tree_k2_c.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/tree_k2_c.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 7.703,
+    "y": 13.955,
+    "z": 7.892
+   },
+   "pudorys_m": null,
+   "usazeni": null,
+   "kolize": {
+    "shape": "cylinder",
+    "radius": 0.5,
+    "height": 3.0,
+    "offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": false,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 4644,
+   "vrcholy": 6894,
+   "meshe": 1,
+   "materialove_sloty": 2,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_kura.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_kura.gdshader",
+     "sdileny_s_modely": 2
+    },
+    {
+     "slot": 1,
+     "nazev": null,
+     "cesta": "res://assets/pirati/materialy/tree_k2_listi.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/tree_k2_listi.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "tree_k2_kura_albedo.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_albedo.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_normal.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_normal.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "formát 21",
+     "soubor": "png",
+     "parametr": "normal_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_kura_moss.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_kura_moss.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT1 (S3TC)",
+     "soubor": "png",
+     "parametr": "moss_tex",
+     "slot": 0,
+     "sdilena_s_modely": 2
+    },
+    {
+     "nazev": "tree_k2_listi_atlas.png",
+     "cesta": "res://assets/pirati/textury/tree_k2_listi_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "albedo_tex",
+     "slot": 1,
+     "sdilena_s_modely": 2
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -4.213,
+     -0.615,
+     -4.859
+    ],
+    "max": [
+     3.49,
+     13.34,
+     3.033
+    ]
+   },
+   "pivot": {
+    "popis": "nad patou (model sahá 0.61 m pod pivot), mimo střed půdorysu (X vpravo, Z vpředu)",
+    "posun_stredu_m": [
+     -0.361,
+     6.363,
+     -0.913
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 7.7,
+    "y": 13.3,
+    "z": 7.9
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/tree_k2_c_persp.jpg",
+    "front": "previews/tree_k2_c_front.jpg",
+    "top": "previews/tree_k2_c_top.jpg",
+    "side": "previews/tree_k2_c_side.jpg"
+   },
+   "mapy": {},
    "lod": null,
    "stavebnice": null,
    "mine_hub": null,
@@ -205045,7 +206495,14 @@
     "side": "previews/plaz_beach_pebbles_01_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -205164,7 +206621,14 @@
     "side": "previews/plaz_beach_pebbles_02_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -205715,7 +207179,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "opici_ostrov": 1
+    "opici_ostrov": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -206223,7 +207694,14 @@
    },
    "mapy": {
     "f02_les_test": 4,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 4,
+    "test_trava_r31_a": 4,
+    "test_trava_r31_b": 4,
+    "test_trava_r31_c": 4,
+    "test_trava_r32_a": 4,
+    "test_trava_r32_b": 4,
+    "test_trava_r32_c": 4
    },
    "lod": null,
    "stavebnice": {
@@ -206399,6 +207877,13 @@
    },
    "mapy": {
     "f02_les_test": 3,
+    "test_trava_r31_0": 3,
+    "test_trava_r31_a": 3,
+    "test_trava_r31_b": 3,
+    "test_trava_r31_c": 3,
+    "test_trava_r32_a": 3,
+    "test_trava_r32_b": 3,
+    "test_trava_r32_c": 3,
     "water_puzzle_02_r1": 8
    },
    "lod": null,
@@ -206575,7 +208060,14 @@
    },
    "mapy": {
     "f02_les_test": 2,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 2,
+    "test_trava_r31_a": 2,
+    "test_trava_r31_b": 2,
+    "test_trava_r31_c": 2,
+    "test_trava_r32_a": 2,
+    "test_trava_r32_b": 2,
+    "test_trava_r32_c": 2
    },
    "lod": null,
    "stavebnice": {
@@ -206906,7 +208398,14 @@
     "side": "previews/plaz_shell_scallop_cream_side.jpg"
    },
    "mapy": {
-    "f02_les_test": 1
+    "f02_les_test": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
@@ -207632,7 +209131,14 @@
    },
    "mapy": {
     "f02_les_test": 1,
-    "ostrov_les": 1
+    "ostrov_les": 1,
+    "test_trava_r31_0": 1,
+    "test_trava_r31_a": 1,
+    "test_trava_r31_b": 1,
+    "test_trava_r31_c": 1,
+    "test_trava_r32_a": 1,
+    "test_trava_r32_b": 1,
+    "test_trava_r32_c": 1
    },
    "lod": null,
    "stavebnice": null,
