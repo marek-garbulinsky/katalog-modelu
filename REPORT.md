@@ -7,8 +7,8 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 | | počet |
 |---|---|
-| modelů celkem | 983 |
-| se 4 náhledy | 977 |
+| modelů celkem | 987 |
+| se 4 náhledy | 981 |
 | animovaných / s pohyblivými částmi | 82 |
 | stavebnicových dílů | 347 |
 | v kolekci MINE-HUB | 573 |
@@ -90,4 +90,4 @@ Modely bez čtyř náhledů (6): enemy_guard, npc_barnabas, npc_silas, npc_roder
 
 Modely bez dat meshe (23, jen údaje z katalogu): enemy_guard, npc_barnabas, npc_silas, npc_roderick, npc_tobias, training_dummy, animal_turtle, animal_lizard, animal_gull, enemy_zbrojmistr, enemy_crab, enemy_rock_crab, enemy_hermit_crab, enemy_rock_guardian, enemy_desert_scorpion, enemy_scorpion_king, enemy_tide_guardian, enemy_rohac, enemy_monkey, enemy_monkey_thrower, enemy_monkey_king, enemy_mole, enemy_mole_armored
 
-Aktuální modely nepoužité v žádné mapě editoru: 315
+Aktuální modely nepoužité v žádné mapě editoru: 319

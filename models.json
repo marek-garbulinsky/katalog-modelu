@@ -1,6 +1,6 @@
 {
  "vygenerovano": "2027-01-02",
- "modelu": 983,
+ "modelu": 987,
  "modely": [
   {
    "id": "enemy_guard",
@@ -201070,6 +201070,490 @@
     "front": "previews/bush_kit_01_e1_front.jpg",
     "top": "previews/bush_kit_01_e1_top.jpg",
     "side": "previews/bush_kit_01_e1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "fern_kit_01_f1",
+   "nazev": "F1 – Lesní kapradí (FERN-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "fern_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FERN-KIT-01 R3 – schválená výtvarná verze (2027-01-02): lesní kapradí – 8 dlouhých listů stoupá a pak převisá, 3 štíhlé mladé listy uprostřed, sdílený atlas fern_kit_01_atlas 1024 × 1024 (196 / 86 / 36 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/fern_kit_01/modely/fern_kit_01_f1.json",
+   "mesh": "res://assets/pirati/modely/fern_kit_01_f1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/fern_kit_01_f1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.433,
+    "y": 0.567,
+    "z": 1.442
+   },
+   "pudorys_m": [
+    1.433,
+    1.442
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 196,
+   "vrcholy": 218,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "fern_kit_01",
+     "cesta": "res://assets/pirati/materialy/fern_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 3
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "fern_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/fern_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 3
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.712,
+     0.004,
+     -0.695
+    ],
+    "max": [
+     0.721,
+     0.571,
+     0.747
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.005,
+     0.287,
+     0.026
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.433,
+    "y": 0.567,
+    "z": 1.442
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/fern_kit_01_f1_persp.jpg",
+    "front": "previews/fern_kit_01_f1_front.jpg",
+    "top": "previews/fern_kit_01_f1_top.jpg",
+    "side": "previews/fern_kit_01_f1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "fern_kit_01_f2",
+   "nazev": "F2 – Mladé kapradí (FERN-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "fern_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FERN-KIT-01 R3 – schválená výtvarná verze (2027-01-02): mladé kapradí – 6 širších listů s 10 páry lístků a 2 stočené výhonky, sdílený atlas fern_kit_01_atlas 1024 × 1024 (92 / 42 / 16 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/fern_kit_01/modely/fern_kit_01_f2.json",
+   "mesh": "res://assets/pirati/modely/fern_kit_01_f2.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/fern_kit_01_f2.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.731,
+    "y": 0.301,
+    "z": 0.664
+   },
+   "pudorys_m": [
+    0.732,
+    0.664
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 92,
+   "vrcholy": 112,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "fern_kit_01",
+     "cesta": "res://assets/pirati/materialy/fern_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 3
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "fern_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/fern_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 3
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.378,
+     0.0,
+     -0.388
+    ],
+    "max": [
+     0.353,
+     0.301,
+     0.276
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X střed, Z vpředu)",
+    "posun_stredu_m": [
+     -0.013,
+     0.15,
+     -0.056
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.732,
+    "y": 0.301,
+    "z": 0.664
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/fern_kit_01_f2_persp.jpg",
+    "front": "previews/fern_kit_01_f2_front.jpg",
+    "top": "previews/fern_kit_01_f2_top.jpg",
+    "side": "previews/fern_kit_01_f2_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "fern_kit_01_p1",
+   "nazev": "P1 – Lesní rostlina (FERN-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "fern_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FERN-KIT-01 R3 – schválená výtvarná verze (2027-01-02): lesní rostlina – růžice 11 listů, tmavé spodní a světlé horní, sdílený atlas fern_kit_01_atlas 1024 × 1024 (132 / 56 / 20 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/fern_kit_01/modely/fern_kit_01_p1.json",
+   "mesh": "res://assets/pirati/modely/fern_kit_01_p1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/fern_kit_01_p1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.754,
+    "y": 0.279,
+    "z": 0.762
+   },
+   "pudorys_m": [
+    0.754,
+    0.762
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 132,
+   "vrcholy": 132,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "fern_kit_01",
+     "cesta": "res://assets/pirati/materialy/fern_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 3
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "fern_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/fern_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 3
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.363,
+     0.017,
+     -0.383
+    ],
+    "max": [
+     0.391,
+     0.296,
+     0.379
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.014,
+     0.156,
+     -0.002
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.754,
+    "y": 0.278,
+    "z": 0.762
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/fern_kit_01_p1_persp.jpg",
+    "front": "previews/fern_kit_01_p1_front.jpg",
+    "top": "previews/fern_kit_01_p1_top.jpg",
+    "side": "previews/fern_kit_01_p1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "fern_kit_01_p2",
+   "nazev": "P2 – Tropická rostlina (FERN-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "fern_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FERN-KIT-01 R3 – schválená výtvarná verze (2027-01-02): tropická rostlina – 3 vzpřímené a 4 převislé listy na řapících, svinutý mladý list, asymetrická, sdílený atlas fern_kit_01_atlas 1024 × 1024 (178 / 72 / 20 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/fern_kit_01/modely/fern_kit_01_p2.json",
+   "mesh": "res://assets/pirati/modely/fern_kit_01_p2.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/fern_kit_01_p2.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.301,
+    "y": 0.751,
+    "z": 1.742
+   },
+   "pudorys_m": [
+    1.301,
+    1.742
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 178,
+   "vrcholy": 159,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "fern_kit_01",
+     "cesta": "res://assets/pirati/materialy/fern_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 3
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "fern_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/fern_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 3
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.49,
+     0.0,
+     -0.854
+    ],
+    "max": [
+     0.811,
+     0.751,
+     0.888
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X vlevo, Z střed)",
+    "posun_stredu_m": [
+     0.161,
+     0.376,
+     0.017
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.301,
+    "y": 0.751,
+    "z": 1.742
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/fern_kit_01_p2_persp.jpg",
+    "front": "previews/fern_kit_01_p2_front.jpg",
+    "top": "previews/fern_kit_01_p2_top.jpg",
+    "side": "previews/fern_kit_01_p2_side.jpg"
    },
    "mapy": {},
    "lod": null,
