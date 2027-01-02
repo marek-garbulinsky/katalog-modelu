@@ -1,6 +1,6 @@
 {
  "kolekce": "MINE-HUB",
- "modelu": 573,
+ "modelu": 572,
  "modely": [
   {
    "id": "jeskynni_tma",
@@ -4327,7 +4327,7 @@
      "nazev": "roof_dark_albedo",
      "cesta": null,
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 5
+     "sdileny_s_modely": 2
     },
     {
      "slot": 1,
@@ -4341,7 +4341,7 @@
      "nazev": "roof_old_albedo",
      "cesta": null,
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 5
+     "sdileny_s_modely": 2
     },
     {
      "slot": 3,
@@ -4375,7 +4375,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 6
+     "sdilena_s_modely": 3
     },
     {
      "nazev": "roof_teal_albedo.webp",
@@ -4397,7 +4397,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 6
+     "sdilena_s_modely": 3
     },
     {
      "nazev": "roof_light_albedo.webp",
@@ -18178,7 +18178,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -18191,7 +18191,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -23818,7 +23818,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 1,
@@ -23838,7 +23838,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1b_iron_albedo.png",
@@ -28685,7 +28685,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -28731,7 +28731,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -28938,14 +28938,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 3,
@@ -28976,7 +28976,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -28987,7 +28987,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1b_iron_albedo.png",
@@ -32673,7 +32673,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
@@ -32715,7 +32715,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1b_iron_albedo.png",
@@ -32890,7 +32890,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 1,
@@ -32910,7 +32910,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1b_iron_albedo.png",
@@ -33094,14 +33094,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 1,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
@@ -33121,7 +33121,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -33132,7 +33132,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1a_albedo.png",
@@ -33333,14 +33333,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -33375,7 +33375,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -33386,7 +33386,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -33596,14 +33596,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -33638,7 +33638,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -33649,7 +33649,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -33859,14 +33859,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -33901,7 +33901,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -33912,7 +33912,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -34122,14 +34122,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -34164,7 +34164,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -34175,7 +34175,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -34385,14 +34385,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -34427,7 +34427,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -34438,7 +34438,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -34648,14 +34648,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -34690,7 +34690,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -34701,7 +34701,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -34911,14 +34911,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -34953,7 +34953,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -34964,7 +34964,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -35174,14 +35174,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -35216,7 +35216,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -35227,7 +35227,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -35437,14 +35437,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -35479,7 +35479,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -35490,7 +35490,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -35700,7 +35700,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -35735,7 +35735,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -35945,14 +35945,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -35987,7 +35987,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -35998,7 +35998,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -36208,14 +36208,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -36250,7 +36250,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -36261,7 +36261,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -36471,14 +36471,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -36513,7 +36513,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -36524,7 +36524,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -36734,14 +36734,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -36776,7 +36776,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -36787,7 +36787,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -36997,14 +36997,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -37039,7 +37039,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -37050,7 +37050,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -37260,14 +37260,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -37302,7 +37302,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -37313,7 +37313,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -37523,14 +37523,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 3,
@@ -37572,7 +37572,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -37583,7 +37583,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1a_albedo.png",
@@ -38303,7 +38303,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
@@ -38334,7 +38334,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "dust_rope_01.webp",
@@ -40374,7 +40374,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 1,
@@ -40394,7 +40394,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "fortress_v1b_iron_albedo.png",
@@ -40494,217 +40494,6 @@
    "glb_poznamka": "materiály z Blenderu; ve hře může mít model jiný (herní) materiál"
   },
   {
-   "id": "barnabas_house_v1_m03_podest",
-   "nazev": "BH M03 · Dřevěná podesta se schodem 2,2 × 1,1 m",
-   "karta": "stavby",
-   "podkategorie": "moduly",
-   "skupina": "stavba",
-   "kit": "barnabas_house_v1",
-   "stav": "aktualni",
-   "nahrada": null,
-   "skryty": false,
-   "popis": "Bez kolize (Elias jde po terénu).",
-   "zdroj": "blender/barnabas_house_v1/modely/barnabas_house_v1_m03_podest.glb",
-   "mesh": "res://assets/pirati/modely/barnabas_house_v1_m03_podest.res",
-   "scena": null,
-   "scena_zdroj": null,
-   "nahled_puvodni": "res://assets/pirati/nahledy/barnabas_house_v1_m03_podest.png",
-   "meritko": 1.0,
-   "rozmery_m": {
-    "x": 2.198,
-    "y": 0.777,
-    "z": 1.484
-   },
-   "pudorys_m": [
-    2.197,
-    1.484
-   ],
-   "usazeni": "floor",
-   "kolize": {
-    "shape": "none"
-   },
-   "sockety": [],
-   "svetlo": null,
-   "civ_varianta": null,
-   "obalka": null,
-   "bez_stinu": false,
-   "barvy_vrcholu": false,
-   "materialy_knihovna": [
-    "drevo_a",
-    "drevo_b",
-    "drevo_c"
-   ],
-   "trojuhelniky": 384,
-   "vrcholy": 768,
-   "meshe": 1,
-   "materialove_sloty": 3,
-   "materialy": [
-    {
-     "slot": 0,
-     "nazev": "oak_warm_albedo",
-     "cesta": "res://assets/pirati/materialy/oak_warm_albedo.tres",
-     "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 12
-    },
-    {
-     "slot": 1,
-     "nazev": "oak_dark_albedo",
-     "cesta": "res://assets/pirati/materialy/oak_dark_albedo.tres",
-     "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 20
-    },
-    {
-     "slot": 2,
-     "nazev": "oak_old_albedo",
-     "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
-     "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
-    }
-   ],
-   "textury": [
-    {
-     "nazev": "oak_warm_albedo.webp",
-     "cesta": "res://assets/pirati/textury/oak_warm_albedo.webp",
-     "sirka": 512,
-     "vyska": 512,
-     "format": "DXT1 (S3TC)",
-     "soubor": "webp",
-     "parametr": "albedo_texture",
-     "slot": 0,
-     "sdilena_s_modely": 12
-    },
-    {
-     "nazev": "oak_dark_albedo.webp",
-     "cesta": "res://assets/pirati/textury/oak_dark_albedo.webp",
-     "sirka": 512,
-     "vyska": 512,
-     "format": "DXT1 (S3TC)",
-     "soubor": "webp",
-     "parametr": "albedo_texture",
-     "slot": 1,
-     "sdilena_s_modely": 20
-    },
-    {
-     "nazev": "oak_old_albedo.webp",
-     "cesta": "res://assets/pirati/textury/oak_old_albedo.webp",
-     "sirka": 512,
-     "vyska": 512,
-     "format": "DXT1 (S3TC)",
-     "soubor": "webp",
-     "parametr": "albedo_texture",
-     "slot": 2,
-     "sdilena_s_modely": 73
-    }
-   ],
-   "shader_animovany": false,
-   "aabb_m": {
-    "min": [
-     -1.099,
-     -0.18,
-     -0.014
-    ],
-    "max": [
-     1.099,
-     0.597,
-     1.47
-    ]
-   },
-   "pivot": {
-    "popis": "nad patou (model sahá 0.18 m pod pivot), mimo střed půdorysu (X střed, Z vzadu)",
-    "posun_stredu_m": [
-     0.0,
-     0.209,
-     0.728
-    ]
-   },
-   "rozmery_katalog_m": {
-    "x": 2.197,
-    "y": 0.777,
-    "z": 1.484
-   },
-   "rozmery_zdroj": "herní mesh",
-   "pivot_popis_knihovna": "uprostřed hrany u zdi, Z = terén; deska 0,6 m",
-   "predni_strana": null,
-   "animace": [],
-   "pohyblive_casti": [],
-   "znacky": [],
-   "rizeni_animace": [],
-   "stavy": [],
-   "chovani": null,
-   "sebratelne": null,
-   "interaktivni": false,
-   "nahledy": {
-    "persp": "previews/barnabas_house_v1_m03_podest_persp.jpg",
-    "front": "previews/barnabas_house_v1_m03_podest_front.jpg",
-    "top": "previews/barnabas_house_v1_m03_podest_top.jpg",
-    "side": "previews/barnabas_house_v1_m03_podest_side.jpg"
-   },
-   "mapy": {},
-   "lod": null,
-   "stavebnice": {
-    "rodina": "schody",
-    "typ_dilu": "ostatní",
-    "modul_m": {
-     "x": 2.25,
-     "z": 1.5
-    },
-    "napojeni": "nedostupné (model nemá sockety; skládá se podle rozměru)",
-    "doporuceny_rozestup_m": 2.198,
-    "kompatibilni": [],
-    "dily_kitu": {
-     "ostatní": [
-      "barnabas_house_v1_m03_podest"
-     ]
-    },
-    "varianty": [],
-    "civ_varianta": null,
-    "materialy_kitu": [
-     "res://assets/pirati/materialy/oak_dark_albedo.tres",
-     "res://assets/pirati/materialy/oak_old_albedo.tres",
-     "res://assets/pirati/materialy/oak_warm_albedo.tres"
-    ]
-   },
-   "mine_hub": {
-    "skupiny": [
-     "Kamenná architektura a dlažba"
-    ],
-    "v_mapach_dolu": []
-   },
-   "orientace": {
-    "nahoru": "+Y",
-    "jednotky": "metry",
-    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
-    "predni_strana": null,
-    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
-   },
-   "glb": "models/barnabas_house_v1_m03_podest.glb",
-   "glb_zdroj": "zdrojový GLB (textury převedeny na WebP)",
-   "glb_zdrojovy_soubor": "blender/barnabas_house_v1/modely/barnabas_house_v1_m03_podest.glb",
-   "glb_rozmery_m": {
-    "x": 2.197,
-    "y": 0.777,
-    "z": 1.484
-   },
-   "glb_aabb_m": {
-    "min": [
-     -1.099,
-     -0.18,
-     -0.014
-    ],
-    "max": [
-     1.099,
-     0.597,
-     1.47
-    ]
-   },
-   "glb_bajtu": 44092,
-   "glb_textur": 0,
-   "glb_materialu": 3,
-   "glb_trojuhelniku": 384,
-   "glb_materialy_priblizne": [],
-   "glb_poznamka": "materiály z Blenderu; ve hře může mít model jiný (herní) materiál"
-  },
-  {
    "id": "barnabas_v1_a06_plank",
    "nazev": "BA06 · Samostatné prkno 1,2 × 0,2 m",
    "karta": "pobrezi",
@@ -40753,7 +40542,7 @@
      "nazev": "oak_dark_albedo",
      "cesta": "res://assets/pirati/materialy/oak_dark_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 20
+     "sdileny_s_modely": 15
     }
    ],
    "textury": [
@@ -40766,7 +40555,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 20
+     "sdilena_s_modely": 15
     }
    ],
    "shader_animovany": false,
@@ -40952,21 +40741,21 @@
      "nazev": "oak_dark_albedo",
      "cesta": "res://assets/pirati/materialy/oak_dark_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 20
+     "sdileny_s_modely": 15
     },
     {
      "slot": 1,
      "nazev": "oak_warm_albedo",
      "cesta": "res://assets/pirati/materialy/oak_warm_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 12
+     "sdileny_s_modely": 8
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -40979,7 +40768,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 20
+     "sdilena_s_modely": 15
     },
     {
      "nazev": "oak_warm_albedo.webp",
@@ -40990,7 +40779,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 12
+     "sdilena_s_modely": 8
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -41001,7 +40790,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -42936,7 +42725,7 @@
      "nazev": "oak_warm_albedo",
      "cesta": "res://assets/pirati/materialy/oak_warm_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 12
+     "sdileny_s_modely": 8
     },
     {
      "slot": 1,
@@ -42956,7 +42745,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 12
+     "sdilena_s_modely": 8
     }
    ],
    "shader_animovany": false,
@@ -80961,14 +80750,14 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     },
     {
      "slot": 2,
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -80992,7 +80781,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 1,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     },
     {
      "nazev": "oak_old_albedo.webp",
@@ -81003,7 +80792,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 2,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,
@@ -142088,7 +141877,7 @@
      "nazev": "oak_old_albedo",
      "cesta": "res://assets/pirati/materialy/oak_old_albedo.tres",
      "typ": "StandardMaterial3D",
-     "sdileny_s_modely": 73
+     "sdileny_s_modely": 70
     }
    ],
    "textury": [
@@ -142101,7 +141890,7 @@
      "soubor": "webp",
      "parametr": "albedo_texture",
      "slot": 0,
-     "sdilena_s_modely": 73
+     "sdilena_s_modely": 70
     }
    ],
    "shader_animovany": false,

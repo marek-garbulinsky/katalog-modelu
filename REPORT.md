@@ -7,12 +7,12 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 | | počet |
 |---|---|
-| modelů celkem | 990 |
-| se 4 náhledy | 984 |
+| modelů celkem | 991 |
+| se 4 náhledy | 985 |
 | animovaných / s pohyblivými částmi | 82 |
-| stavebnicových dílů | 347 |
-| v kolekci MINE-HUB | 573 |
-| s GLB (Three.js) | 573 |
+| stavebnicových dílů | 346 |
+| v kolekci MINE-HUB | 572 |
+| s GLB (Three.js) | 572 |
 | použitých aspoň v jedné mapě | 655 |
 | map prohledaných | 29 |
 
@@ -20,7 +20,7 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 - Starobylá civilizace V1/V2: 185
 - Jeskynní skály, převisy a suť: 147
-- Kamenná architektura a dlažba: 138
+- Kamenná architektura a dlažba: 137
 - Důlní vozíky a koleje: 57
 - Osvětlení a dekorace: 56
 - Vodní kola, kanály a stavidla: 38
@@ -37,7 +37,7 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 - dlažba: 65
 - dřevěné konstrukce: 39
 - pilíře: 33
-- schody: 18
+- schody: 17
 - energetické kanály: 15
 - koleje: 8
 - zábradlí: 7
@@ -76,8 +76,8 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 ## GLB pro Three.js (zatím jen kolekce MINE-HUB)
 
-- `models/<id>.glb`: 573 modelů, 107.8 MB; cesta je v `models.json` v poli `glb` (relativně k `models.json`).
-- 423 převzato ze zdrojového GLB (rozměry i poloha sedí s herním meshem na 1 cm a měřítko 1); geometrie a materiály z Blenderu, textury převedené na WebP.
+- `models/<id>.glb`: 572 modelů, 107.8 MB; cesta je v `models.json` v poli `glb` (relativně k `models.json`).
+- 422 převzato ze zdrojového GLB (rozměry i poloha sedí s herním meshem na 1 cm a měřítko 1); geometrie a materiály z Blenderu, textury převedené na WebP.
 - 150 exportováno z herního meshe: geometrie, rozměry, pivot a měřítko přesně jako ve hře, textury uvnitř GLB.
 - 22 modelů má aspoň jeden přibližný materiál (pole `glb_materialy_priblizne`): ve hře používají procedurální shader (pískovec s rýhami, skály dolu, záře), který formát glTF neumí; GLB má místo něj PBR materiál v hlavní barvě shaderu, s barvami vrcholů a září. Vzhled je proto jednodušší než ve hře.
 - Textury jsou v GLB jako WebP (rozšíření `EXT_texture_webp`, Three.js `GLTFLoader` ho načte sám; starší prohlížeče bez WebP nezobrazí textury). Každý GLB je samostatný, sdílené textury jsou proto v několika souborech.
@@ -90,4 +90,4 @@ Modely bez čtyř náhledů (6): enemy_guard, npc_barnabas, npc_silas, npc_roder
 
 Modely bez dat meshe (23, jen údaje z katalogu): enemy_guard, npc_barnabas, npc_silas, npc_roderick, npc_tobias, training_dummy, animal_turtle, animal_lizard, animal_gull, enemy_zbrojmistr, enemy_crab, enemy_rock_crab, enemy_hermit_crab, enemy_rock_guardian, enemy_desert_scorpion, enemy_scorpion_king, enemy_tide_guardian, enemy_rohac, enemy_monkey, enemy_monkey_thrower, enemy_monkey_king, enemy_mole, enemy_mole_armored
 
-Aktuální modely nepoužité v žádné mapě editoru: 322
+Aktuální modely nepoužité v žádné mapě editoru: 323
