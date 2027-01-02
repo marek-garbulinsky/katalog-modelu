@@ -7,8 +7,8 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 | | počet |
 |---|---|
-| modelů celkem | 990 |
-| se 4 náhledy | 984 |
+| modelů celkem | 995 |
+| se 4 náhledy | 989 |
 | animovaných / s pohyblivými částmi | 82 |
 | stavebnicových dílů | 347 |
 | v kolekci MINE-HUB | 573 |

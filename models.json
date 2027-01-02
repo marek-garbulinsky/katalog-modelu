@@ -1,6 +1,6 @@
 {
  "vygenerovano": "2027-01-02",
- "modelu": 990,
+ "modelu": 995,
  "modely": [
   {
    "id": "enemy_guard",
@@ -209140,6 +209140,611 @@
     "test_trava_r32_b": 1,
     "test_trava_r32_c": 1
    },
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_k1",
+   "nazev": "K1 – Bílé květiny (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): bílé květiny – 7 květů s 8 plátky a žlutým středem, úzké a kopinaté listy u báze; sdílený atlas flower_kit_01_atlas 1024 × 1024 (74 / 36 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01), Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_k1.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_k1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_k1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.397,
+    "y": 0.235,
+    "z": 0.423
+   },
+   "pudorys_m": [
+    0.397,
+    0.423
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 74,
+   "vrcholy": 118,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 4
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.204,
+     0.0,
+     -0.198
+    ],
+    "max": [
+     0.193,
+     0.235,
+     0.225
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     -0.005,
+     0.117,
+     0.013
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.397,
+    "y": 0.235,
+    "z": 0.423
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_k1_persp.jpg",
+    "front": "previews/flower_kit_01_k1_front.jpg",
+    "top": "previews/flower_kit_01_k1_top.jpg",
+    "side": "previews/flower_kit_01_k1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_k2",
+   "nazev": "K2 – Žluté květiny (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): žluté květiny – 6 květů s 5 zaoblenými plátky a poupě, listy u báze; sdílený atlas flower_kit_01_atlas 1024 × 1024 (74 / 36 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01), Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_k2.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_k2.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_k2.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.309,
+    "y": 0.281,
+    "z": 0.284
+   },
+   "pudorys_m": [
+    0.309,
+    0.284
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 74,
+   "vrcholy": 118,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 4
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.162,
+     0.0,
+     -0.129
+    ],
+    "max": [
+     0.147,
+     0.281,
+     0.155
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     -0.008,
+     0.141,
+     0.013
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.309,
+    "y": 0.281,
+    "z": 0.284
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_k2_persp.jpg",
+    "front": "previews/flower_kit_01_k2_front.jpg",
+    "top": "previews/flower_kit_01_k2_top.jpg",
+    "side": "previews/flower_kit_01_k2_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_k3",
+   "nazev": "K3 – Modrofialové zvonky (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): modrofialové zvonky – 5 stonků s převislými zvonky (křížené karty), úzké listy; sdílený atlas flower_kit_01_atlas 1024 × 1024 (80 / 30 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01), Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_k3.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_k3.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_k3.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.343,
+    "y": 0.327,
+    "z": 0.311
+   },
+   "pudorys_m": [
+    0.344,
+    0.311
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 80,
+   "vrcholy": 120,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 4
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.206,
+     0.0,
+     -0.154
+    ],
+    "max": [
+     0.137,
+     0.327,
+     0.157
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X vpravo, Z střed)",
+    "posun_stredu_m": [
+     -0.034,
+     0.164,
+     0.002
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.344,
+    "y": 0.327,
+    "z": 0.311
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_k3_persp.jpg",
+    "front": "previews/flower_kit_01_k3_front.jpg",
+    "top": "previews/flower_kit_01_k3_top.jpg",
+    "side": "previews/flower_kit_01_k3_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_h1",
+   "nazev": "H1 – Lesní houby (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): lesní houby – 4 hnědé houby různé velikosti, nepravidelné klobouky s lupeny, bez větru; sdílený atlas flower_kit_01_atlas 1024 × 1024 (156 / 108 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01_pevne), Alpha Scissor, bez větru, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_h1.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_h1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_h1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.328,
+    "y": 0.244,
+    "z": 0.296
+   },
+   "pudorys_m": [
+    0.328,
+    0.297
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 156,
+   "vrcholy": 146,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01_pevne",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01_pevne.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 1
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 4
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.139,
+     0.0,
+     -0.158
+    ],
+    "max": [
+     0.189,
+     0.244,
+     0.138
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X vlevo, Z střed)",
+    "posun_stredu_m": [
+     0.025,
+     0.122,
+     -0.01
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.328,
+    "y": 0.244,
+    "z": 0.297
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_h1_persp.jpg",
+    "front": "previews/flower_kit_01_h1_front.jpg",
+    "top": "previews/flower_kit_01_h1_top.jpg",
+    "side": "previews/flower_kit_01_h1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_h2",
+   "nazev": "H2 – Červené houby (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): červené houby – 4 houby s tlumeně červenými klobouky a krémovými tečkami, bez větru; sdílený atlas flower_kit_01_atlas 1024 × 1024 (168 / 120 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01_pevne), Alpha Scissor, bez větru, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_h2.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_h2.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_h2.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.359,
+    "y": 0.297,
+    "z": 0.331
+   },
+   "pudorys_m": [
+    0.36,
+    0.33
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 168,
+   "vrcholy": 156,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01_pevne",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01_pevne.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 1
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 4
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.204,
+     0.0,
+     -0.181
+    ],
+    "max": [
+     0.155,
+     0.297,
+     0.15
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X vpravo, Z střed)",
+    "posun_stredu_m": [
+     -0.024,
+     0.149,
+     -0.015
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.36,
+    "y": 0.297,
+    "z": 0.33
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_h2_persp.jpg",
+    "front": "previews/flower_kit_01_h2_front.jpg",
+    "top": "previews/flower_kit_01_h2_top.jpg",
+    "side": "previews/flower_kit_01_h2_side.jpg"
+   },
+   "mapy": {},
    "lod": null,
    "stavebnice": null,
    "mine_hub": null,
