@@ -1,6 +1,6 @@
 {
- "vygenerovano": "2026-12-31",
- "modelu": 977,
+ "vygenerovano": "2027-01-02",
+ "modelu": 983,
  "modely": [
   {
    "id": "enemy_guard",
@@ -66709,7 +66709,7 @@
     "side": "previews/fortress_v2_floor_1m_side.jpg"
    },
    "mapy": {
-    "zapomenuta_korzarska_pevnost": 206
+    "zapomenuta_korzarska_pevnost": 219
    },
    "lod": null,
    "stavebnice": {
@@ -109563,7 +109563,6 @@
     "side": "previews/ancient_shrine_v1_b15_floor_ring_civ2_side.jpg"
    },
    "mapy": {
-    "mine_hala": 1,
     "svatyne_kamene_prilivu": 1,
     "tajemstvi_ztracene_svatyne": 1
    },
@@ -109683,9 +109682,7 @@
      "Starobylá civilizace V1/V2",
      "Kamenná architektura a dlažba"
     ],
-    "v_mapach_dolu": [
-     "mine_hala"
-    ]
+    "v_mapach_dolu": []
    },
    "orientace": {
     "nahoru": "+Y",
@@ -200360,6 +200357,732 @@
    "glb_materialu": 1,
    "glb_trojuhelniku": 10,
    "glb_materialy_priblizne": []
+  },
+  {
+   "id": "bush_kit_01_a1",
+   "nazev": "Keř A1 – hustý lesní keř (BUSH-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R8 – schválená výtvarná verze (2027-01-02): hustý keř (kopule, široké listy s jemným obloukem) ve třech vrstvách, sdílený atlas bush_kit_01_atlas_r8 1024 × 1280 (412 / 180 / 64 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_a1.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_a1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_a1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.405,
+    "y": 0.739,
+    "z": 1.214
+   },
+   "pudorys_m": [
+    1.405,
+    1.214
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 412,
+   "vrcholy": 618,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.721,
+     0.015,
+     -0.646
+    ],
+    "max": [
+     0.684,
+     0.754,
+     0.568
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     -0.018,
+     0.384,
+     -0.039
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.405,
+    "y": 0.738,
+    "z": 1.214
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_a1_persp.jpg",
+    "front": "previews/bush_kit_01_a1_front.jpg",
+    "top": "previews/bush_kit_01_a1_top.jpg",
+    "side": "previews/bush_kit_01_a1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "bush_kit_01_a1_usporny",
+   "nazev": "Keř A1 – úsporný R3-A (BUSH-KIT-01, test)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R3-A: úsporná varianta keře A1 (240 trojúhelníků LOD0, LOD1/LOD2 sdílené s R3-B), testovací – čeká na výběr varianty.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_a1_usporny.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_a1_usporny.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_a1_usporny.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.453,
+    "y": 0.749,
+    "z": 1.162
+   },
+   "pudorys_m": [
+    1.405,
+    1.214
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 240,
+   "vrcholy": 360,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.723,
+     0.01,
+     -0.556
+    ],
+    "max": [
+     0.73,
+     0.759,
+     0.606
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.003,
+     0.385,
+     0.025
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.405,
+    "y": 0.738,
+    "z": 1.214
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_a1_usporny_persp.jpg",
+    "front": "previews/bush_kit_01_a1_usporny_front.jpg",
+    "top": "previews/bush_kit_01_a1_usporny_top.jpg",
+    "side": "previews/bush_kit_01_a1_usporny_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "bush_kit_01_b1",
+   "nazev": "Keř B1 – nízký rozložitý keř (BUSH-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R8 – schválená výtvarná verze (2027-01-02): nízký, široký, nepravidelně rozložitý keř (laloky do stran, výhonky skloněné ven), sdílený atlas bush_kit_01_atlas_r8 1024 × 1280 (412 / 180 / 64 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_b1.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_b1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_b1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 2.014,
+    "y": 0.509,
+    "z": 1.498
+   },
+   "pudorys_m": [
+    2.013,
+    1.498
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 412,
+   "vrcholy": 618,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -1.027,
+     0.015,
+     -0.847
+    ],
+    "max": [
+     0.987,
+     0.524,
+     0.651
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, mimo střed půdorysu (X střed, Z vpředu)",
+    "posun_stredu_m": [
+     -0.02,
+     0.27,
+     -0.098
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 2.013,
+    "y": 0.509,
+    "z": 1.498
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_b1_persp.jpg",
+    "front": "previews/bush_kit_01_b1_front.jpg",
+    "top": "previews/bush_kit_01_b1_top.jpg",
+    "side": "previews/bush_kit_01_b1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "bush_kit_01_c1",
+   "nazev": "Keř C1 – vyšší asymetrický keř (BUSH-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R8 – schválená výtvarná verze (2027-01-02): vyšší asymetrický keř se třemi patry výhonků a vyoseným vrcholem, sdílený atlas bush_kit_01_atlas_r8 1024 × 1280 (412 / 180 / 64 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_c1.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_c1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_c1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.303,
+    "y": 1.067,
+    "z": 1.311
+   },
+   "pudorys_m": [
+    1.303,
+    1.311
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 412,
+   "vrcholy": 618,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.613,
+     0.013,
+     -0.614
+    ],
+    "max": [
+     0.69,
+     1.08,
+     0.697
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.039,
+     0.547,
+     0.041
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.303,
+    "y": 1.067,
+    "z": 1.311
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_c1_persp.jpg",
+    "front": "previews/bush_kit_01_c1_front.jpg",
+    "top": "previews/bush_kit_01_c1_top.jpg",
+    "side": "previews/bush_kit_01_c1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "bush_kit_01_d1",
+   "nazev": "Keř D1 – kvetoucí keř (BUSH-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R8 – schválená výtvarná verze (2027-01-02): kvetoucí keř z A1 s 10 drobnými krémově bílými květy převážně nahoře, sdílený atlas bush_kit_01_atlas_r8 1024 × 1280 (432 / 200 / 76 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_d1.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_d1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_d1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.405,
+    "y": 0.739,
+    "z": 1.214
+   },
+   "pudorys_m": [
+    1.405,
+    1.214
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 432,
+   "vrcholy": 658,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.721,
+     0.015,
+     -0.646
+    ],
+    "max": [
+     0.684,
+     0.754,
+     0.568
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     -0.018,
+     0.384,
+     -0.039
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.405,
+    "y": 0.738,
+    "z": 1.214
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_d1_persp.jpg",
+    "front": "previews/bush_kit_01_d1_front.jpg",
+    "top": "previews/bush_kit_01_d1_top.jpg",
+    "side": "previews/bush_kit_01_d1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "bush_kit_01_e1",
+   "nazev": "Keř E1 – keř s bobulemi (BUSH-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "bush_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "BUSH-KIT-01 R8 – schválená výtvarná verze (2027-01-02): keř z A1 se skupinkami červenooranžových bobulí mezi listy (jen dekorace), sdílený atlas bush_kit_01_atlas_r8 1024 × 1280 (448 / 198 / 74 trojúhelníků LOD0/1/2, LOD od 10 a 20 m), jeden materiál, Alpha Scissor, vítr, bez kolize a stínu.",
+   "zdroj": "blender/bush_kit_01/modely/bush_kit_01_e1.glb",
+   "mesh": "res://assets/pirati/modely/bush_kit_01_e1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/bush_kit_01_e1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 1.405,
+    "y": 0.739,
+    "z": 1.214
+   },
+   "pudorys_m": [
+    1.405,
+    1.214
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 448,
+   "vrcholy": 690,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "bush_kit_01",
+     "cesta": "res://assets/pirati/materialy/bush_kit_01.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 5
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "bush_kit_01_atlas_r8.png",
+     "cesta": "res://assets/pirati/textury/bush_kit_01_atlas_r8.png",
+     "sirka": 1024,
+     "vyska": 1280,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.721,
+     0.015,
+     -0.646
+    ],
+    "max": [
+     0.684,
+     0.754,
+     0.568
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     -0.018,
+     0.384,
+     -0.039
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 1.405,
+    "y": 0.738,
+    "z": 1.214
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/bush_kit_01_e1_persp.jpg",
+    "front": "previews/bush_kit_01_e1_front.jpg",
+    "top": "previews/bush_kit_01_e1_top.jpg",
+    "side": "previews/bush_kit_01_e1_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
   },
   {
    "id": "sestava_zasoby_korzaru",

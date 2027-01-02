@@ -31425,7 +31425,7 @@
     "side": "previews/fortress_v2_floor_1m_side.jpg"
    },
    "mapy": {
-    "zapomenuta_korzarska_pevnost": 206
+    "zapomenuta_korzarska_pevnost": 219
    },
    "lod": null,
    "stavebnice": {
@@ -58186,7 +58186,6 @@
     "side": "previews/ancient_shrine_v1_b15_floor_ring_civ2_side.jpg"
    },
    "mapy": {
-    "mine_hala": 1,
     "svatyne_kamene_prilivu": 1,
     "tajemstvi_ztracene_svatyne": 1
    },
@@ -58306,9 +58305,7 @@
      "Starobylá civilizace V1/V2",
      "Kamenná architektura a dlažba"
     ],
-    "v_mapach_dolu": [
-     "mine_hala"
-    ]
+    "v_mapach_dolu": []
    },
    "orientace": {
     "nahoru": "+Y",

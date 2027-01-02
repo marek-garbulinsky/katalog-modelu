@@ -1,14 +1,14 @@
 # MODEL-CATALOG-02 – rozšířený katalog modelů
 
-Vygenerováno 2026-12-31 nástrojem `tools/katalog_v2/katalog_v2.sh` z knihovny editoru (`assets/pirati/katalog.json`).
+Vygenerováno 2027-01-02 nástrojem `tools/katalog_v2/katalog_v2.sh` z knihovny editoru (`assets/pirati/katalog.json`).
 Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 ## Souhrn
 
 | | počet |
 |---|---|
-| modelů celkem | 977 |
-| se 4 náhledy | 971 |
+| modelů celkem | 983 |
+| se 4 náhledy | 977 |
 | animovaných / s pohyblivými částmi | 82 |
 | stavebnicových dílů | 347 |
 | v kolekci MINE-HUB | 573 |
@@ -52,7 +52,7 @@ Hra, modely, mapy ani APK se nemění; katalog vzniká mimo export.
 
 ## Jak se údaje získaly
 
-- **Skutečné rozměry** (`rozmery_m`) = obálka herního meshe × výchozí měřítko; údaj knihovny je v `rozmery_katalog_m` (u 42 modelů se liší o víc než 1 cm). Modely bez meshe mají rozměry z knihovny.
+- **Skutečné rozměry** (`rozmery_m`) = obálka herního meshe × výchozí měřítko; údaj knihovny je v `rozmery_katalog_m` (u 43 modelů se liší o víc než 1 cm). Modely bez meshe mají rozměry z knihovny.
 - Měřítko, kolize, sockety, světla, pohyby (motions), otevírání a klipy: katalog knihovny.
 - Trojúhelníky, vrcholy, materiálové sloty, materiály a textury (rozlišení, formát): načtený mesh `.res`, tak jak ho editor dává do hry.
 - Animace a jejich délky, animované uzly, značky (uzly s názvem marker/socket/light/fx/water/energy…): scéna animovaného modelu (`AnimationPlayer`).
@@ -90,4 +90,4 @@ Modely bez čtyř náhledů (6): enemy_guard, npc_barnabas, npc_silas, npc_roder
 
 Modely bez dat meshe (23, jen údaje z katalogu): enemy_guard, npc_barnabas, npc_silas, npc_roderick, npc_tobias, training_dummy, animal_turtle, animal_lizard, animal_gull, enemy_zbrojmistr, enemy_crab, enemy_rock_crab, enemy_hermit_crab, enemy_rock_guardian, enemy_desert_scorpion, enemy_scorpion_king, enemy_tide_guardian, enemy_rohac, enemy_monkey, enemy_monkey_thrower, enemy_monkey_king, enemy_mole, enemy_mole_armored
 
-Aktuální modely nepoužité v žádné mapě editoru: 309
+Aktuální modely nepoužité v žádné mapě editoru: 315
