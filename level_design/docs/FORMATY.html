@@ -16,7 +16,7 @@ th,td{border:1px solid #e2d8c4;padding:4px 7px;text-align:left;vertical-align:to
 code{background:#0000000d;padding:0 4px;border-radius:4px;font-size:.92em}
 .pravidla li{margin:.3em 0}.tab{overflow-x:auto}
 .odkazy a{display:inline-block;background:#fff;border-radius:8px;padding:6px 10px;margin:3px;box-shadow:0 1px 2px #0002;text-decoration:none}
-</style></head><body><main><p class='m'><a href='../'>← Level design</a> · zdroj <code>docs/FORMATY.md</code> (1. 1. 2027)</p><h1 id="formáty-dat-editoru">Formáty dat editoru</h1>
+</style></head><body><main><p class='m'><a href='../'>← Level design</a> · zdroj <code>docs/FORMATY.md</code> (2. 1. 2027)</p><h1 id="formáty-dat-editoru">Formáty dat editoru</h1>
 <p>Popis všech souborů, které editor čte a zapisuje, tak aby šlo data pro import napsat bez ptaní. Co editor umí: <a href="EDITOR.html">EDITOR.md</a>. Modely a typy objektů (id, rozměry, parametry): <a href="../../">KATALOG.md</a>. Příkazy: <a href="NASTROJE.html">NASTROJE.md</a>.</p>
 <p><b>Společné:</b> jednotky metry, osy X východ, Z jih, Y nahoru. <code>rot_deg</code> je ve stupních <b>po směru hodinových ručiček při pohledu shora</b> (lokální +Z → (−sin r, cos r)). Kde je úhel v radiánech, je to výslovně uvedeno.</p>
 <p>Mapy, příběhy, ostrovy a <code>terrain.json</code> editor ukládá jako kanonický JSON: seřazené klíče, čísla na 0,001, celá čísla bez <code>.0</code>, odsazení tabulátorem, atomický zápis (<code>.tmp</code> → přejmenování) se zálohou <code>.bak</code>. Mise v údolí není kanonická (pořadí klíčů jak je). Při čtení se neznámé klíče zachovají.</p>
