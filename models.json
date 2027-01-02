@@ -1,6 +1,6 @@
 {
  "vygenerovano": "2027-01-02",
- "modelu": 995,
+ "modelu": 996,
  "modely": [
   {
    "id": "enemy_guard",
@@ -209743,6 +209743,127 @@
     "front": "previews/flower_kit_01_h2_front.jpg",
     "top": "previews/flower_kit_01_h2_top.jpg",
     "side": "previews/flower_kit_01_h2_side.jpg"
+   },
+   "mapy": {},
+   "lod": null,
+   "stavebnice": null,
+   "mine_hub": null,
+   "orientace": {
+    "nahoru": "+Y",
+    "jednotky": "metry",
+    "souradnice": "pravotočivé, shodné s editorem, glTF i Three.js (X východ, Z jih)",
+    "predni_strana": null,
+    "umisteni_z_mapy": "Three.js: position = (pos[0], y, pos[1]), rotation.y = -rot_deg·π/180 (rot_deg je po směru hodin při pohledu shora), scale = scale objektu; y = výška terénu + y_offset"
+   },
+   "glb": null
+  },
+  {
+   "id": "flower_kit_01_m1",
+   "nazev": "M1 – Mech (FLOWER-KIT-01)",
+   "karta": "stromy",
+   "podkategorie": "",
+   "skupina": "krajina",
+   "kit": "flower_kit_01",
+   "stav": "aktualni",
+   "nahrada": null,
+   "skryty": false,
+   "popis": "FLOWER-KIT-01 – schválená výtvarná verze (2027-01-02): mech – plochý souvislý porost ze 6 překrývajících se polštářků s roztřepeným okrajem a drobnými výhonky, bez větru; sdílený atlas flower_kit_01_atlas 1024 × 1024 (72 / 32 trojúhelníků LOD0/1, LOD1 od 10 m), jeden materiál (flower_kit_01_pevne), Alpha Scissor, bez větru, bez kolize a stínu.",
+   "zdroj": "blender/flower_kit_01/modely/flower_kit_01_m1.json",
+   "mesh": "res://assets/pirati/modely/flower_kit_01_m1.res",
+   "scena": null,
+   "scena_zdroj": null,
+   "nahled_puvodni": "res://assets/pirati/nahledy/flower_kit_01_m1.png",
+   "meritko": 1.0,
+   "rozmery_m": {
+    "x": 0.932,
+    "y": 0.046,
+    "z": 0.762
+   },
+   "pudorys_m": [
+    0.932,
+    0.761
+   ],
+   "usazeni": "floor",
+   "kolize": {
+    "shape": "none"
+   },
+   "sockety": [],
+   "svetlo": null,
+   "civ_varianta": null,
+   "obalka": null,
+   "bez_stinu": true,
+   "barvy_vrcholu": false,
+   "materialy_knihovna": null,
+   "trojuhelniky": 72,
+   "vrcholy": 102,
+   "meshe": 1,
+   "materialove_sloty": 1,
+   "materialy": [
+    {
+     "slot": 0,
+     "nazev": "flower_kit_01_pevne",
+     "cesta": "res://assets/pirati/materialy/flower_kit_01_pevne.tres",
+     "typ": "ShaderMaterial",
+     "shader": "res://assets/pirati/materialy/kere_v2.gdshader",
+     "sdileny_s_modely": 2
+    }
+   ],
+   "textury": [
+    {
+     "nazev": "flower_kit_01_atlas.png",
+     "cesta": "res://assets/pirati/textury/flower_kit_01_atlas.png",
+     "sirka": 1024,
+     "vyska": 1024,
+     "format": "DXT5 (S3TC)",
+     "soubor": "png",
+     "parametr": "leaves",
+     "slot": 0,
+     "sdilena_s_modely": 5
+    }
+   ],
+   "shader_animovany": true,
+   "aabb_m": {
+    "min": [
+     -0.449,
+     0.006,
+     -0.358
+    ],
+    "max": [
+     0.483,
+     0.052,
+     0.404
+    ]
+   },
+   "pivot": {
+    "popis": "na patě modelu, uprostřed půdorysu (X střed, Z střed)",
+    "posun_stredu_m": [
+     0.017,
+     0.029,
+     0.023
+    ]
+   },
+   "rozmery_katalog_m": {
+    "x": 0.932,
+    "y": 0.046,
+    "z": 0.761
+   },
+   "rozmery_zdroj": "herní mesh",
+   "predni_strana": null,
+   "animace": [],
+   "pohyblive_casti": [],
+   "znacky": [],
+   "rizeni_animace": [
+    "shader (materiál používá TIME)"
+   ],
+   "stavy": [],
+   "chovani": null,
+   "sebratelne": null,
+   "interaktivni": false,
+   "nahledy": {
+    "persp": "previews/flower_kit_01_m1_persp.jpg",
+    "front": "previews/flower_kit_01_m1_front.jpg",
+    "top": "previews/flower_kit_01_m1_top.jpg",
+    "side": "previews/flower_kit_01_m1_side.jpg"
    },
    "mapy": {},
    "lod": null,
